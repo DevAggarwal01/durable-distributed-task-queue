@@ -1,0 +1,43 @@
+name: durable-core
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - compiler: g++
+            preset: dev
+          - compiler: clang++
+            preset: dev
+          - compiler: g++
+            preset: asan
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build g++ clang pkg-config libssl-dev libpqxx-dev \
+            libgrpc++-dev libprotobuf-dev protobuf-compiler protobuf-compiler-grpc libgtest-dev postgresql-16 clang-format-18 \
+            libcurl4-openssl-dev prometheus-cpp-dev ffmpeg curl clang-tidy-18
+      - name: Format
+        run: find src include tests -type f \( -name '*.cpp' -o -name '*.hpp' \) -print0 | xargs -0 clang-format-18 --dry-run --Werror
+      - name: Build
+        run: |
+          cmake --preset ${{ matrix.preset }} -DCMAKE_CXX_COMPILER=${{ matrix.compiler }}
+          cmake --build --preset ${{ matrix.preset }} -j2
+      - name: PostgreSQL and gRPC failure tests
+        run: bash scripts/demo.sh "$PWD/build/${{ matrix.preset }}"
+      - name: Static analysis
+        if: matrix.compiler == 'clang++'
+        run: clang-tidy-18 -p build/dev src/*.cpp --quiet
+      - name: Test logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ matrix.compiler }}-${{ matrix.preset }}
+          path: |
+            build/${{ matrix.preset }}/Testing/Temporary/
+            /tmp/ddtq-e2e-*/*.log
+            /tmp/ddtq-test.*/postgres.log

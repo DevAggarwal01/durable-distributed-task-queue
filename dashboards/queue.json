@@ -1,0 +1,10 @@
+{
+  "title": "Durable task queue", "uid": "ddtq", "schemaVersion": 39, "version": 1,
+  "time": {"from":"now-15m","to":"now"}, "refresh":"5s",
+  "panels": [
+    {"id":1,"type":"timeseries","title":"Jobs by state","datasource":{"type":"prometheus","uid":"prometheus"},"gridPos":{"x":0,"y":0,"w":12,"h":8},"targets":[{"expr":"max by(state)(ddtq_jobs)","legendFormat":"{{state}}"}]},
+    {"id":2,"type":"timeseries","title":"Attempts by status and kind","datasource":{"type":"prometheus","uid":"prometheus"},"gridPos":{"x":12,"y":0,"w":12,"h":8},"targets":[{"expr":"max by(status,kind)(ddtq_attempts)","legendFormat":"{{status}} {{kind}}"}]},
+    {"id":3,"type":"timeseries","title":"RPC p95 seconds","datasource":{"type":"prometheus","uid":"prometheus"},"gridPos":{"x":0,"y":8,"w":12,"h":8},"targets":[{"expr":"histogram_quantile(0.95,sum by(le)(rate(ddtq_rpc_seconds_bucket[1m])))"}]},
+    {"id":4,"type":"timeseries","title":"Speculation slots used","datasource":{"type":"prometheus","uid":"prometheus"},"gridPos":{"x":12,"y":8,"w":12,"h":8},"targets":[{"expr":"max(ddtq_speculation_slots_used)"}]}
+  ]
+}

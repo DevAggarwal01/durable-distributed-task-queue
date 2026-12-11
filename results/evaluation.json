@@ -1,0 +1,4873 @@
+{
+  "description": "Controlled synthetic workload; worker time is wall time, not CPU cycles",
+  "runs": [
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.770001,
+      "p95_seconds": 1.263166,
+      "p99_seconds": 1.263166,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6778162473329368,
+      "queue_wait_seconds": [
+        0.145505,
+        0.665666,
+        0.110475,
+        0.175651
+      ],
+      "worker_seconds_per_job": 0.5977500081062317,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "b2eaeaa7-4873-4a73-b39b-3187031c9e43",
+          "latency": 0.74519,
+          "queue_wait": 0.145505
+        },
+        {
+          "job_id": "3efd3caf-2715-427e-9773-063ccfd29100",
+          "latency": 1.263166,
+          "queue_wait": 0.665666
+        },
+        {
+          "job_id": "dce9f795-77ee-4ccb-868e-80801da8804a",
+          "latency": 0.710812,
+          "queue_wait": 0.110475
+        },
+        {
+          "job_id": "b1ab7c65-3ddb-4a7e-bfce-632af8f44c4b",
+          "latency": 0.770001,
+          "queue_wait": 0.175651
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-1y1ehn5d",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.261927,
+      "p95_seconds": 5.292686,
+      "p99_seconds": 5.292686,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.7191293403563714,
+      "queue_wait_seconds": [
+        0.661466,
+        0.157295,
+        0.110278,
+        0.164825
+      ],
+      "worker_seconds_per_job": 1.7320000529289246,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "2efaf6c2-62e5-4dae-b0a9-812f627278ac",
+          "latency": 1.261927,
+          "queue_wait": 0.661466
+        },
+        {
+          "job_id": "a2d0abd6-8f72-49a2-a8be-5ac6d02dc64e",
+          "latency": 0.757228,
+          "queue_wait": 0.157295
+        },
+        {
+          "job_id": "57a08f7a-cc0b-4d86-8eda-f5a3eac2304d",
+          "latency": 0.708766,
+          "queue_wait": 0.110278
+        },
+        {
+          "job_id": "e35624b2-6f2a-4bc3-964c-93bb234e4c21",
+          "latency": 5.292686,
+          "queue_wait": 0.164825
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-86r69rpt",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.765355,
+      "p95_seconds": 1.262787,
+      "p99_seconds": 1.262787,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.695321787988882,
+      "queue_wait_seconds": [
+        0.147583,
+        0.660336,
+        0.111247,
+        0.174025
+      ],
+      "worker_seconds_per_job": 0.5997499823570251,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "36259151-6929-4f50-8e97-7eaae7abb7ba",
+          "latency": 0.746784,
+          "queue_wait": 0.147583
+        },
+        {
+          "job_id": "a897f4f6-8121-4c4c-98e7-90f0dd63d882",
+          "latency": 1.262787,
+          "queue_wait": 0.660336
+        },
+        {
+          "job_id": "cf5dc882-3897-4432-ab9a-e095c242f639",
+          "latency": 0.715729,
+          "queue_wait": 0.111247
+        },
+        {
+          "job_id": "640e5508-df42-495c-9fbf-903dfc9745ab",
+          "latency": 0.765355,
+          "queue_wait": 0.174025
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-c_stijr1",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.260746,
+      "p95_seconds": 1.297965,
+      "p99_seconds": 1.297965,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6324691791702004,
+      "queue_wait_seconds": [
+        0.109577,
+        0.147454,
+        0.661594,
+        0.176186
+      ],
+      "worker_seconds_per_job": 0.8857499957084656,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.023948192596435547
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "b565fc7b-5519-416d-8cd1-f672015ec652",
+          "latency": 0.70872,
+          "queue_wait": 0.109577
+        },
+        {
+          "job_id": "55bcb3e2-c350-415a-9166-495439bf48fc",
+          "latency": 0.746059,
+          "queue_wait": 0.147454
+        },
+        {
+          "job_id": "25697f41-41e3-434c-b689-e6ffe4245b73",
+          "latency": 1.260746,
+          "queue_wait": 0.661594
+        },
+        {
+          "job_id": "b90c6f6b-655f-4cba-b6d1-9cc04f485bf2",
+          "latency": 1.297965,
+          "queue_wait": 0.176186
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-_0mia274",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.77218,
+      "p95_seconds": 1.269025,
+      "p99_seconds": 1.269025,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6448491246246393,
+      "queue_wait_seconds": [
+        0.151722,
+        0.116545,
+        0.173966,
+        0.669759
+      ],
+      "worker_seconds_per_job": 0.5992500185966492,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "ef7a16cd-9335-4493-b056-b17253ca6d9d",
+          "latency": 0.751055,
+          "queue_wait": 0.151722
+        },
+        {
+          "job_id": "1440fd11-fa0e-49f8-93c9-1a3188879a9d",
+          "latency": 0.715579,
+          "queue_wait": 0.116545
+        },
+        {
+          "job_id": "b1dcf96a-1c63-4747-a8a4-f39f24ab6b68",
+          "latency": 0.77218,
+          "queue_wait": 0.173966
+        },
+        {
+          "job_id": "bbb35997-cca3-4206-84d3-c6c5aa74bd91",
+          "latency": 1.269025,
+          "queue_wait": 0.669759
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-wqasxvew",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.260066,
+      "p95_seconds": 1.296549,
+      "p99_seconds": 1.296549,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5675005539820837,
+      "queue_wait_seconds": [
+        0.146098,
+        0.111108,
+        0.176362,
+        0.661855
+      ],
+      "worker_seconds_per_job": 0.8857500553131104,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.02436995506286621
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "49544fe2-3c95-49df-a63e-1ef383297608",
+          "latency": 0.749849,
+          "queue_wait": 0.146098
+        },
+        {
+          "job_id": "2ee99bce-75f7-460f-94b3-2c4f5a579608",
+          "latency": 0.71331,
+          "queue_wait": 0.111108
+        },
+        {
+          "job_id": "79f86651-7196-44e8-9795-f5707c63cd97",
+          "latency": 1.296549,
+          "queue_wait": 0.176362
+        },
+        {
+          "job_id": "9bb6b8e4-6e7f-429d-86fc-e5646355b0e7",
+          "latency": 1.260066,
+          "queue_wait": 0.661855
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-tiiwk87_",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 1,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.067951,
+      "p95_seconds": 1.84797,
+      "p99_seconds": 1.84797,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 1.9440432434645114,
+      "queue_wait_seconds": [
+        0.147042,
+        0.971166,
+        0.109846,
+        0.177572
+      ],
+      "worker_seconds_per_job": 0.8827499747276306,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.01699995994567871,
+        0.019999980926513672,
+        0.020999908447265625,
+        0.02200007438659668,
+        0.02500009536743164,
+        0.02700018882751465,
+        0.029000043869018555,
+        0.029999971389770508,
+        0.03299999237060547,
+        0.034999847412109375,
+        0.037999868392944336,
+        0.01699995994567871,
+        0.01699995994567871,
+        0.019999980926513672,
+        0.020999908447265625,
+        0.021000146865844727,
+        0.026000022888183594,
+        0.02700018882751465,
+        0.029000043869018555,
+        0.03099989891052246,
+        0.031999826431274414,
+        0.03600001335144043,
+        0.03800010681152344,
+        0.01399993896484375,
+        0.021999835968017578,
+        0.017999887466430664,
+        0.020999908447265625,
+        0.02200007438659668,
+        0.02500009536743164,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.032000064849853516,
+        0.032000064849853516,
+        0.03299999237060547,
+        0.03699994087219238,
+        0.014999866485595703,
+        0.015999794006347656,
+        0.01900005340576172,
+        0.019999980926513672,
+        0.024000167846679688,
+        0.02500009536743164,
+        0.02700018882751465,
+        0.028999805450439453,
+        0.03099989891052246,
+        0.03299999237060547,
+        0.03399991989135742,
+        0.03900003433227539
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "b6251acf-2c02-4db5-9005-e08040caaed4",
+          "latency": 1.0275,
+          "queue_wait": 0.147042
+        },
+        {
+          "job_id": "742c0288-a701-4c40-88a7-09777b588526",
+          "latency": 1.84797,
+          "queue_wait": 0.971166
+        },
+        {
+          "job_id": "0245ef65-7475-4937-9a29-b6e9d08ae09c",
+          "latency": 0.991728,
+          "queue_wait": 0.109846
+        },
+        {
+          "job_id": "ea620768-8828-425c-bb8b-e933f6192cd1",
+          "latency": 1.067951,
+          "queue_wait": 0.177572
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-woy9qt7y",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 1,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.782866,
+      "p95_seconds": 5.569568,
+      "p99_seconds": 5.569568,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.6790680159266576,
+      "queue_wait_seconds": [
+        0.916993,
+        0.172139,
+        0.109739,
+        0.148137
+      ],
+      "worker_seconds_per_job": 2.002750039100647,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.01900005340576172,
+        0.014999866485595703,
+        0.01900005340576172,
+        0.021000146865844727,
+        0.021000146865844727,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.0280001163482666,
+        0.029000043869018555,
+        0.03099989891052246,
+        0.034999847412109375,
+        0.03600001335144043,
+        0.014000177383422852,
+        0.016000032424926758,
+        0.01900005340576172,
+        0.020999908447265625,
+        0.02200007438659668,
+        0.02500009536743164,
+        0.026000022888183594,
+        0.029999971389770508,
+        0.029000043869018555,
+        0.03299999237060547,
+        0.03299999237060547,
+        0.03500008583068848,
+        0.017999887466430664,
+        0.014999866485595703,
+        0.01900005340576172,
+        0.02200007438659668,
+        0.02200007438659668,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.026000022888183594,
+        0.03000020980834961,
+        0.03099989891052246,
+        0.03900003433227539,
+        0.03699994087219238,
+        0.014000177383422852,
+        0.01699995994567871,
+        0.017999887466430664,
+        0.020000219345092773,
+        0.021999835968017578,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.029000043869018555,
+        0.029999971389770508,
+        0.03299999237060547,
+        0.03299999237060547,
+        0.03600001335144043
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "5f40978f-9629-49e5-be88-c9b4d8ee6e10",
+          "latency": 1.782866,
+          "queue_wait": 0.916993
+        },
+        {
+          "job_id": "18e80d7c-5dbe-46d1-9b15-16d4be89dcc8",
+          "latency": 5.569568,
+          "queue_wait": 0.172139
+        },
+        {
+          "job_id": "0a340576-a139-4e66-8b30-8bc482f1f637",
+          "latency": 0.981157,
+          "queue_wait": 0.109739
+        },
+        {
+          "job_id": "e5ee186a-5cbf-43db-8ef6-03be2b64e9fc",
+          "latency": 1.02298,
+          "queue_wait": 0.148137
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-wl67ptin",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 1,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.043865,
+      "p95_seconds": 1.788653,
+      "p99_seconds": 1.788653,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.006008735376262,
+      "queue_wait_seconds": [
+        0.173735,
+        0.119384,
+        0.920593,
+        0.156176
+      ],
+      "worker_seconds_per_job": 0.8684999346733093,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.017000198364257812,
+        0.018000125885009766,
+        0.01900005340576172,
+        0.021999835968017578,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.029999971389770508,
+        0.032000064849853516,
+        0.031000137329101562,
+        0.03500008583068848,
+        0.015000104904174805,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.020999908447265625,
+        0.023000001907348633,
+        0.023000001907348633,
+        0.02499985694885254,
+        0.0280001163482666,
+        0.032000064849853516,
+        0.03299999237060547,
+        0.03399991989135742,
+        0.034999847412109375,
+        0.016000032424926758,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.01900005340576172,
+        0.026000022888183594,
+        0.02500009536743164,
+        0.02500009536743164,
+        0.0279998779296875,
+        0.029000043869018555,
+        0.031000137329101562,
+        0.03399991989135742,
+        0.03600001335144043,
+        0.01699995994567871,
+        0.017000198364257812,
+        0.019999980926513672,
+        0.020000219345092773,
+        0.02200007438659668,
+        0.02500009536743164,
+        0.02499985694885254,
+        0.026999950408935547,
+        0.031000137329101562,
+        0.03099989891052246,
+        0.032000064849853516,
+        0.037000179290771484
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "0ef6f907-7bd1-42dd-9c40-17f8d2b941b6",
+          "latency": 1.043865,
+          "queue_wait": 0.173735
+        },
+        {
+          "job_id": "94831e1b-f1ba-4b16-9574-1a89c9211b5f",
+          "latency": 0.988007,
+          "queue_wait": 0.119384
+        },
+        {
+          "job_id": "4e958c4d-f911-4b19-9792-ed1539f019dc",
+          "latency": 1.788653,
+          "queue_wait": 0.920593
+        },
+        {
+          "job_id": "0d0e4cc8-93c7-444c-90f8-f4dc53ee0acf",
+          "latency": 1.024576,
+          "queue_wait": 0.156176
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-m90vzmlq",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 1,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.61596,
+      "p95_seconds": 1.784755,
+      "p99_seconds": 1.784755,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 1.9073937284451155,
+      "queue_wait_seconds": [
+        0.174764,
+        0.918602,
+        0.14882,
+        0.109415
+      ],
+      "worker_seconds_per_job": 1.1785000562667847,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 94341,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.019999980926513672,
+        0.021999835968017578,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.028999805450439453,
+        0.029999971389770508,
+        0.031000137329101562,
+        0.03399991989135742,
+        0.03699994087219238,
+        0.02500009536743164,
+        0.026999950408935547,
+        0.029999971389770508,
+        0.029000043869018555,
+        0.031000137329101562,
+        0.03399991989135742,
+        0.03699994087219238,
+        0.03600001335144043,
+        0.017999887466430664,
+        0.016000032424926758,
+        0.01900005340576172,
+        0.019999980926513672,
+        0.026000022888183594,
+        0.02499985694885254,
+        0.026000022888183594,
+        0.028999805450439453,
+        0.029999971389770508,
+        0.03099989891052246,
+        0.03299999237060547,
+        0.03699994087219238,
+        0.014000177383422852,
+        0.017999887466430664,
+        0.018999814987182617,
+        0.019999980926513672,
+        0.02200007438659668,
+        0.023999929428100586,
+        0.026999950408935547,
+        0.0280001163482666,
+        0.029999971389770508,
+        0.031000137329101562,
+        0.03500008583068848,
+        0.03500008583068848,
+        0.014000177383422852,
+        0.019999980926513672,
+        0.017999887466430664,
+        0.02200007438659668,
+        0.02200007438659668
+      ],
+      "loser_cancellation_seconds": [
+        0.016305208206176758
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "becd4505-b87f-46c5-a710-c1fb3eab4a9a",
+          "latency": 1.61596,
+          "queue_wait": 0.174764
+        },
+        {
+          "job_id": "bd66c2eb-08c8-4dd1-ae84-0ba12debe6ea",
+          "latency": 1.784755,
+          "queue_wait": 0.918602
+        },
+        {
+          "job_id": "4aa5d767-26c1-452f-882c-f560bf25da23",
+          "latency": 1.018575,
+          "queue_wait": 0.14882
+        },
+        {
+          "job_id": "bf5d91c2-8c79-49a2-b3ac-7fcf6ef6ca5f",
+          "latency": 0.980031,
+          "queue_wait": 0.109415
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-jv5vybog",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 1,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.986703,
+      "p95_seconds": 1.654517,
+      "p99_seconds": 1.654517,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.1050258317426196,
+      "queue_wait_seconds": [
+        0.112427,
+        0.0749,
+        0.776454,
+        0.002606
+      ],
+      "worker_seconds_per_job": 0.8774999976158142,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.014999866485595703,
+        0.015000104904174805,
+        0.018000125885009766,
+        0.019999980926513672,
+        0.02200007438659668,
+        0.023000001907348633,
+        0.026999950408935547,
+        0.029999971389770508,
+        0.037000179290771484,
+        0.03399991989135742,
+        0.03399991989135742,
+        0.034999847412109375,
+        0.01900005340576172,
+        0.016000032424926758,
+        0.01900005340576172,
+        0.019999980926513672,
+        0.02500009536743164,
+        0.0279998779296875,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.03600001335144043,
+        0.032000064849853516,
+        0.031999826431274414,
+        0.034999847412109375,
+        0.016000032424926758,
+        0.016000032424926758,
+        0.018000125885009766,
+        0.02200007438659668,
+        0.021999835968017578,
+        0.024000167846679688,
+        0.02500009536743164,
+        0.029999971389770508,
+        0.029000043869018555,
+        0.03399991989135742,
+        0.03800010681152344,
+        0.03600001335144043,
+        0.016000032424926758,
+        0.017000198364257812,
+        0.019999980926513672,
+        0.021000146865844727,
+        0.023999929428100586,
+        0.02499985694885254,
+        0.02499985694885254,
+        0.029999971389770508,
+        0.029999971389770508,
+        0.032000064849853516,
+        0.03399991989135742,
+        0.03900003433227539
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "82bd1bd0-dab5-4451-a272-8f6e21f42f2d",
+          "latency": 0.986703,
+          "queue_wait": 0.112427
+        },
+        {
+          "job_id": "2a2b79b1-ae0c-4d43-90a3-39ccee42c81c",
+          "latency": 0.951331,
+          "queue_wait": 0.0749
+        },
+        {
+          "job_id": "777d3477-e2d7-4da6-8056-5f3b1ce66df0",
+          "latency": 1.654517,
+          "queue_wait": 0.776454
+        },
+        {
+          "job_id": "f46e2ea7-76e7-4c88-b8a1-9d8deb29d23e",
+          "latency": 0.883683,
+          "queue_wait": 0.002606
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-ico025_e",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 1,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.658582,
+      "p95_seconds": 1.833933,
+      "p99_seconds": 1.833933,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 1.9534089243630772,
+      "queue_wait_seconds": [
+        0.146639,
+        0.176635,
+        0.109128,
+        0.969578
+      ],
+      "worker_seconds_per_job": 1.1912500262260437,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 94341,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.02200007438659668,
+        0.021999835968017578,
+        0.02499985694885254,
+        0.02499985694885254,
+        0.026999950408935547,
+        0.03099989891052246,
+        0.03399991989135742,
+        0.039999961853027344,
+        0.03599977493286133,
+        0.01399993896484375,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.019999980926513672,
+        0.021999835968017578,
+        0.023999929428100586,
+        0.02500009536743164,
+        0.0280001163482666,
+        0.03099989891052246,
+        0.029999971389770508,
+        0.03299999237060547,
+        0.03800010681152344,
+        0.018000125885009766,
+        0.015000104904174805,
+        0.017999887466430664,
+        0.02200007438659668,
+        0.021999835968017578,
+        0.02499985694885254,
+        0.02499985694885254,
+        0.0280001163482666,
+        0.029000043869018555,
+        0.03299999237060547,
+        0.03399991989135742,
+        0.03600001335144043,
+        0.024000167846679688,
+        0.026000022888183594,
+        0.029000043869018555,
+        0.029999971389770508,
+        0.032000064849853516,
+        0.03299999237060547,
+        0.037000179290771484,
+        0.037999868392944336,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.017999887466430664,
+        0.020999908447265625,
+        0.023000001907348633
+      ],
+      "loser_cancellation_seconds": [
+        0.015112876892089844
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "86e3852c-ac94-46d3-b6fd-4ba0b0aaf3a5",
+          "latency": 1.022217,
+          "queue_wait": 0.146639
+        },
+        {
+          "job_id": "000ccdd3-aaa4-4d3d-ba44-b204d5ae21ec",
+          "latency": 1.658582,
+          "queue_wait": 0.176635
+        },
+        {
+          "job_id": "34519b76-9c9e-49f1-9ea8-d7bb9ccaf164",
+          "latency": 0.989691,
+          "queue_wait": 0.109128
+        },
+        {
+          "job_id": "7739889b-bb61-473b-b592-f62647d7db7d",
+          "latency": 1.833933,
+          "queue_wait": 0.969578
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-61xobax0",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.767684,
+      "p95_seconds": 1.256499,
+      "p99_seconds": 1.256499,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.619438925024052,
+      "queue_wait_seconds": [
+        0.109477,
+        0.660255,
+        0.148336,
+        0.173477
+      ],
+      "worker_seconds_per_job": 0.5980000495910645,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "67629282-ece4-40e6-8a49-02f5f89cad50",
+          "latency": 0.708106,
+          "queue_wait": 0.109477
+        },
+        {
+          "job_id": "88d28b5f-b718-4451-872f-70fcadd5bdd1",
+          "latency": 1.256499,
+          "queue_wait": 0.660255
+        },
+        {
+          "job_id": "9f3b1628-3153-4227-b6b9-357f0217cf7c",
+          "latency": 0.751838,
+          "queue_wait": 0.148336
+        },
+        {
+          "job_id": "90da56b8-5ca2-42bd-9dd3-c8cf8197215e",
+          "latency": 0.767684,
+          "queue_wait": 0.173477
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-i_qbboem",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.261283,
+      "p95_seconds": 5.301505,
+      "p99_seconds": 5.301505,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.7181623577707535,
+      "queue_wait_seconds": [
+        0.122253,
+        0.173658,
+        0.663941,
+        0.156817
+      ],
+      "worker_seconds_per_job": 1.7292500138282776,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "7834e204-906d-48a0-9f29-5716c6874dca",
+          "latency": 0.718506,
+          "queue_wait": 0.122253
+        },
+        {
+          "job_id": "b0a988e2-a5e4-402e-a0d3-f95f61d3b98b",
+          "latency": 5.301505,
+          "queue_wait": 0.173658
+        },
+        {
+          "job_id": "d4ec7054-9758-4411-95af-1ccffb1cfacb",
+          "latency": 1.261283,
+          "queue_wait": 0.663941
+        },
+        {
+          "job_id": "ffa03647-b5b6-46dc-b03f-359e28933240",
+          "latency": 0.753291,
+          "queue_wait": 0.156817
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-u1d9tjb8",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.763337,
+      "p95_seconds": 1.256748,
+      "p99_seconds": 1.256748,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6999703072103194,
+      "queue_wait_seconds": [
+        0.152004,
+        0.659534,
+        0.109598,
+        0.171235
+      ],
+      "worker_seconds_per_job": 0.5982500314712524,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "30d0060a-c20a-484c-945f-64b9b2977aec",
+          "latency": 0.755728,
+          "queue_wait": 0.152004
+        },
+        {
+          "job_id": "45465598-303d-4eef-8e82-b5f4bdb85e89",
+          "latency": 1.256748,
+          "queue_wait": 0.659534
+        },
+        {
+          "job_id": "40b85f5d-25b9-42ba-97c3-c4e77ebb2d6c",
+          "latency": 0.708916,
+          "queue_wait": 0.109598
+        },
+        {
+          "job_id": "ed9e75b9-6c7c-47ed-9ee7-0e5ba1e48fe4",
+          "latency": 0.763337,
+          "queue_wait": 0.171235
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-i_p80pic",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.260774,
+      "p95_seconds": 1.296854,
+      "p99_seconds": 1.296854,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.583051827338958,
+      "queue_wait_seconds": [
+        0.112752,
+        0.173228,
+        0.662753,
+        0.149243
+      ],
+      "worker_seconds_per_job": 0.8820001482963562,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.01881098747253418
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "14f5fd80-aa1d-4b16-b745-3b1bc99cfdac",
+          "latency": 0.710272,
+          "queue_wait": 0.112752
+        },
+        {
+          "job_id": "f342588d-d05b-45a0-a566-3569df36d6a2",
+          "latency": 1.296854,
+          "queue_wait": 0.173228
+        },
+        {
+          "job_id": "2f9faaf2-6f81-4bc9-b09d-111a8745e809",
+          "latency": 1.260774,
+          "queue_wait": 0.662753
+        },
+        {
+          "job_id": "2b9d3a17-3137-4be1-abcd-19dae9377499",
+          "latency": 0.746897,
+          "queue_wait": 0.149243
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-_21z7orn",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.764458,
+      "p95_seconds": 1.253708,
+      "p99_seconds": 1.253708,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.7311090342000073,
+      "queue_wait_seconds": [
+        0.173773,
+        0.659494,
+        0.111159,
+        0.147216
+      ],
+      "worker_seconds_per_job": 0.5990000367164612,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "9fb23844-df72-4875-afda-807284b09791",
+          "latency": 0.764458,
+          "queue_wait": 0.173773
+        },
+        {
+          "job_id": "0957d263-3ccc-44d1-a6e8-34fc255b3856",
+          "latency": 1.253708,
+          "queue_wait": 0.659494
+        },
+        {
+          "job_id": "eceb77b7-0c91-4e7a-87bd-fc365b1b15af",
+          "latency": 0.715661,
+          "queue_wait": 0.111159
+        },
+        {
+          "job_id": "2e3b6d44-aedb-4a6a-87a3-a2f18b6740a8",
+          "latency": 0.751775,
+          "queue_wait": 0.147216
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-ss__wiw8",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.303335,
+      "p95_seconds": 1.340721,
+      "p99_seconds": 1.340721,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.4842980269261363,
+      "queue_wait_seconds": [
+        0.17334,
+        0.659192,
+        0.111244,
+        0.148585
+      ],
+      "worker_seconds_per_job": 0.9332499504089355,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.08889389038085938
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "8069e7e7-7c77-4d79-9cb4-69be5af00dc3",
+          "latency": 1.340721,
+          "queue_wait": 0.17334
+        },
+        {
+          "job_id": "097a44b4-5da7-49e2-b6ec-7b6746c557f9",
+          "latency": 1.303335,
+          "queue_wait": 0.659192
+        },
+        {
+          "job_id": "e07ae3f1-e077-4dc1-8d9f-19d70d8703fe",
+          "latency": 0.708987,
+          "queue_wait": 0.111244
+        },
+        {
+          "job_id": "506cb0e5-7f13-4928-b238-709e71958ba2",
+          "latency": 0.747869,
+          "queue_wait": 0.148585
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-5sl9iyjc",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 2,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.919762,
+      "p95_seconds": 1.556084,
+      "p99_seconds": 1.556084,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.2903505323598656,
+      "queue_wait_seconds": [
+        0.148382,
+        0.171523,
+        0.81531,
+        0.110267
+      ],
+      "worker_seconds_per_job": 0.7397499680519104,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.021000146865844727,
+        0.023000001907348633,
+        0.026999950408935547,
+        0.029000043869018555,
+        0.03400015830993652,
+        0.01699995994567871,
+        0.019999980926513672,
+        0.023000001907348633,
+        0.026999950408935547,
+        0.032000064849853516,
+        0.03900003433227539,
+        0.018999814987182617,
+        0.01900005340576172,
+        0.023000001907348633,
+        0.026000022888183594,
+        0.03000020980834961,
+        0.03600001335144043,
+        0.020999908447265625,
+        0.019999980926513672,
+        0.023000001907348633,
+        0.029000043869018555,
+        0.031999826431274414,
+        0.037999868392944336
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "db602dc1-a2f7-4f47-bb88-6d462425ab12",
+          "latency": 0.882027,
+          "queue_wait": 0.148382
+        },
+        {
+          "job_id": "0b32a16f-e93d-4930-a6ba-bfbf12b98664",
+          "latency": 0.919762,
+          "queue_wait": 0.171523
+        },
+        {
+          "job_id": "a8b5f0b3-7626-46f1-94b4-c149f9ea9076",
+          "latency": 1.556084,
+          "queue_wait": 0.81531
+        },
+        {
+          "job_id": "801337ec-7009-47c9-bfff-608ceeb487b5",
+          "latency": 0.845755,
+          "queue_wait": 0.110267
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-7dpsx6hg",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 2,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.553919,
+      "p95_seconds": 5.444408,
+      "p99_seconds": 5.444408,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.6959022748972892,
+      "queue_wait_seconds": [
+        0.124073,
+        0.156784,
+        0.177522,
+        0.814299
+      ],
+      "worker_seconds_per_job": 1.874000072479248,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.026999950408935547,
+        0.023000001907348633,
+        0.0280001163482666,
+        0.031999826431274414,
+        0.03699994087219238,
+        0.014999866485595703,
+        0.020999908447265625,
+        0.023000001907348633,
+        0.029000043869018555,
+        0.031999826431274414,
+        0.03500008583068848,
+        0.01900005340576172,
+        0.020999908447265625,
+        0.023000001907348633,
+        0.0280001163482666,
+        0.031999826431274414,
+        0.03600001335144043,
+        0.016000032424926758,
+        0.021000146865844727,
+        0.026000022888183594,
+        0.029000043869018555,
+        0.03299999237060547,
+        0.03400015830993652
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "952601f5-ed47-454a-9239-bb3b8901ced9",
+          "latency": 0.866233,
+          "queue_wait": 0.124073
+        },
+        {
+          "job_id": "2c85de22-239c-481f-9e58-92369f1cf9b4",
+          "latency": 0.902633,
+          "queue_wait": 0.156784
+        },
+        {
+          "job_id": "af359961-2d77-49d7-a056-8fd3d9d3bde4",
+          "latency": 5.444408,
+          "queue_wait": 0.177522
+        },
+        {
+          "job_id": "4fe58f1d-dd0f-47cc-a127-610b1dca8953",
+          "latency": 1.553919,
+          "queue_wait": 0.814299
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-kw_4x4_q",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 2,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.920381,
+      "p95_seconds": 1.561418,
+      "p99_seconds": 1.561418,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.2410997022440253,
+      "queue_wait_seconds": [
+        0.815139,
+        0.174812,
+        0.14922,
+        0.109787
+      ],
+      "worker_seconds_per_job": 0.7444999814033508,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.020999908447265625,
+        0.020999908447265625,
+        0.024000167846679688,
+        0.0279998779296875,
+        0.03299999237060547,
+        0.03699994087219238,
+        0.01900005340576172,
+        0.020999908447265625,
+        0.024000167846679688,
+        0.026999950408935547,
+        0.03099989891052246,
+        0.03500008583068848,
+        0.017999887466430664,
+        0.02499985694885254,
+        0.023999929428100586,
+        0.0280001163482666,
+        0.031000137329101562,
+        0.03699994087219238,
+        0.015999794006347656,
+        0.020999908447265625,
+        0.023000001907348633,
+        0.02700018882751465,
+        0.03099989891052246,
+        0.03800010681152344
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "7541dcb8-0830-4b61-8064-2050b44032a5",
+          "latency": 1.561418,
+          "queue_wait": 0.815139
+        },
+        {
+          "job_id": "f70591dd-c40f-4b90-b824-657c7d995e2d",
+          "latency": 0.920381,
+          "queue_wait": 0.174812
+        },
+        {
+          "job_id": "572bb354-f3e5-469b-8e4a-7f3d7294f162",
+          "latency": 0.889539,
+          "queue_wait": 0.14922
+        },
+        {
+          "job_id": "c03e4360-6f84-4452-b976-fd4f46654d65",
+          "latency": 0.853659,
+          "queue_wait": 0.109787
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-i16bk7b2",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 2,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.399699,
+      "p95_seconds": 1.554845,
+      "p99_seconds": 1.554845,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.260642959545692,
+      "queue_wait_seconds": [
+        0.147995,
+        0.81524,
+        0.174759,
+        0.109173
+      ],
+      "worker_seconds_per_job": 1.0049999952316284,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.01900005340576172,
+        0.02200007438659668,
+        0.023000001907348633,
+        0.0280001163482666,
+        0.032000064849853516,
+        0.03500008583068848,
+        0.016000032424926758,
+        0.021000146865844727,
+        0.02500009536743164,
+        0.029000043869018555,
+        0.032000064849853516,
+        0.03500008583068848,
+        0.019999980926513672,
+        0.021999835968017578,
+        0.023000001907348633,
+        0.0280001163482666,
+        0.032000064849853516,
+        0.03600001335144043,
+        0.029000043869018555,
+        0.029000043869018555,
+        0.03300023078918457,
+        0.037999868392944336,
+        0.021000146865844727,
+        0.019999980926513672
+      ],
+      "loser_cancellation_seconds": [
+        0.027827978134155273
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "bf85f5ad-9a7a-4021-aa88-ff972ccb434a",
+          "latency": 0.890203,
+          "queue_wait": 0.147995
+        },
+        {
+          "job_id": "56f7a264-bb27-42cd-8b3a-b2bd896f6bb1",
+          "latency": 1.554845,
+          "queue_wait": 0.81524
+        },
+        {
+          "job_id": "819b43f7-1045-4432-9b33-02f504c94742",
+          "latency": 1.399699,
+          "queue_wait": 0.174759
+        },
+        {
+          "job_id": "dabec19b-c0c3-4b9e-802d-1e7785ae2086",
+          "latency": 0.851916,
+          "queue_wait": 0.109173
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-eung1d5b",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 2,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.922704,
+      "p95_seconds": 1.557775,
+      "p99_seconds": 1.557775,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.133117392455363,
+      "queue_wait_seconds": [
+        0.174015,
+        0.151101,
+        0.814583,
+        0.111305
+      ],
+      "worker_seconds_per_job": 0.7415000200271606,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.018000125885009766,
+        0.02200007438659668,
+        0.023000001907348633,
+        0.02700018882751465,
+        0.03099989891052246,
+        0.03400015830993652,
+        0.015999794006347656,
+        0.020999908447265625,
+        0.023999929428100586,
+        0.0280001163482666,
+        0.032000064849853516,
+        0.03699994087219238,
+        0.01900005340576172,
+        0.01900005340576172,
+        0.023000001907348633,
+        0.026999950408935547,
+        0.032000064849853516,
+        0.03500008583068848,
+        0.021000146865844727,
+        0.019999980926513672,
+        0.023999929428100586,
+        0.029999971389770508,
+        0.031000137329101562,
+        0.03500008583068848
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "1caedfb3-f828-4aa4-9702-451b23e45d5d",
+          "latency": 0.922704,
+          "queue_wait": 0.174015
+        },
+        {
+          "job_id": "fa0d8a64-3650-4df6-9742-05110d9924a1",
+          "latency": 0.885568,
+          "queue_wait": 0.151101
+        },
+        {
+          "job_id": "954271cb-d33c-4eb6-9fdf-8e35ab29d665",
+          "latency": 1.557775,
+          "queue_wait": 0.814583
+        },
+        {
+          "job_id": "978a5774-1464-4508-9026-51f1633ba6b1",
+          "latency": 0.849085,
+          "queue_wait": 0.111305
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-pxcm9kra",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 2,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.401748,
+      "p95_seconds": 1.55618,
+      "p99_seconds": 1.55618,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.2736234860157962,
+      "queue_wait_seconds": [
+        0.814495,
+        0.155249,
+        0.172028,
+        0.113931
+      ],
+      "worker_seconds_per_job": 1.000499963760376,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.020999908447265625,
+        0.023999929428100586,
+        0.029000043869018555,
+        0.031000137329101562,
+        0.03399991989135742,
+        0.01699995994567871,
+        0.02200007438659668,
+        0.024000167846679688,
+        0.0280001163482666,
+        0.03399991989135742,
+        0.03500008583068848,
+        0.01699995994567871,
+        0.023000001907348633,
+        0.023000001907348633,
+        0.0280001163482666,
+        0.032000064849853516,
+        0.03299999237060547,
+        0.026999950408935547,
+        0.029999971389770508,
+        0.03500008583068848,
+        0.040000200271606445,
+        0.016000032424926758,
+        0.021999835968017578
+      ],
+      "loser_cancellation_seconds": [
+        0.00901484489440918
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "f6dd4157-8b58-4733-9f4a-1d92ea72bb97",
+          "latency": 1.55618,
+          "queue_wait": 0.814495
+        },
+        {
+          "job_id": "35bb14d4-eff5-40c3-9350-a976830179b0",
+          "latency": 0.892502,
+          "queue_wait": 0.155249
+        },
+        {
+          "job_id": "4b85f1f3-3993-428e-a23e-ab653ca8a49c",
+          "latency": 1.401748,
+          "queue_wait": 0.172028
+        },
+        {
+          "job_id": "40ce598e-7c63-45ec-b6a9-f6f718eee61a",
+          "latency": 0.853738,
+          "queue_wait": 0.113931
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-vxbami4e",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.761019,
+      "p95_seconds": 1.265571,
+      "p99_seconds": 1.265571,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.716008724903184,
+      "queue_wait_seconds": [
+        0.661663,
+        0.159421,
+        0.163578,
+        0.113226
+      ],
+      "worker_seconds_per_job": 0.5972499847412109,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "f6ff6be8-d164-48d7-b539-14df2b929bfe",
+          "latency": 1.265571,
+          "queue_wait": 0.661663
+        },
+        {
+          "job_id": "a791e6c2-c42d-4edd-b0fe-e77702bc12cd",
+          "latency": 0.753136,
+          "queue_wait": 0.159421
+        },
+        {
+          "job_id": "428708c7-e2bf-402e-8263-a799fcde03d2",
+          "latency": 0.761019,
+          "queue_wait": 0.163578
+        },
+        {
+          "job_id": "b58ecec7-9d24-45e1-8e45-b2a053bff918",
+          "latency": 0.705338,
+          "queue_wait": 0.113226
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-1wufokn3",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.268714,
+      "p95_seconds": 5.294314,
+      "p99_seconds": 5.294314,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.7239107880426234,
+      "queue_wait_seconds": [
+        0.161466,
+        0.166805,
+        0.117231,
+        0.66785
+      ],
+      "worker_seconds_per_job": 1.7317500114440918,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "9274e0e5-6fd0-4a06-a00e-e1cb0af8f0d6",
+          "latency": 0.759797,
+          "queue_wait": 0.161466
+        },
+        {
+          "job_id": "525574cb-5e65-46ab-9d69-facbbae744ef",
+          "latency": 5.294314,
+          "queue_wait": 0.166805
+        },
+        {
+          "job_id": "f30318d0-5761-4001-af6d-7e2b3537a3ba",
+          "latency": 0.715474,
+          "queue_wait": 0.117231
+        },
+        {
+          "job_id": "b430f861-e29f-41f0-a5a0-d05cd3782943",
+          "latency": 1.268714,
+          "queue_wait": 0.66785
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-6_zpd83x",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.771956,
+      "p95_seconds": 1.266799,
+      "p99_seconds": 1.266799,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.7349152440486466,
+      "queue_wait_seconds": [
+        0.174218,
+        0.664681,
+        0.117535,
+        0.152178
+      ],
+      "worker_seconds_per_job": 0.6010000705718994,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "84a60e19-2f1b-43c3-82b2-3d9f8fa16f60",
+          "latency": 0.771956,
+          "queue_wait": 0.174218
+        },
+        {
+          "job_id": "39b37836-dabd-4b88-a884-8e8f6840bc39",
+          "latency": 1.266799,
+          "queue_wait": 0.664681
+        },
+        {
+          "job_id": "8a6f198d-2354-4c3a-9429-3735189bde9a",
+          "latency": 0.716545,
+          "queue_wait": 0.117535
+        },
+        {
+          "job_id": "f8fce4df-206f-4ac8-ab72-e8de46a5f61c",
+          "latency": 0.758483,
+          "queue_wait": 0.152178
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-3zdj60q4",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.263217,
+      "p95_seconds": 1.301273,
+      "p99_seconds": 1.301273,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5737378350875777,
+      "queue_wait_seconds": [
+        0.149379,
+        0.112613,
+        0.66398,
+        0.177145
+      ],
+      "worker_seconds_per_job": 0.8862500190734863,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.022015094757080078
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "0e23168c-277b-41a7-8baf-c99392f65355",
+          "latency": 0.752747,
+          "queue_wait": 0.149379
+        },
+        {
+          "job_id": "f0f0c551-4710-4715-911d-e02d3e59e435",
+          "latency": 0.714126,
+          "queue_wait": 0.112613
+        },
+        {
+          "job_id": "46a6adc0-86b1-4773-b498-33fda3469d7d",
+          "latency": 1.263217,
+          "queue_wait": 0.66398
+        },
+        {
+          "job_id": "c626356e-ac90-4b2c-a86c-d220cd2c16de",
+          "latency": 1.301273,
+          "queue_wait": 0.177145
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-55dsme7g",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.774149,
+      "p95_seconds": 1.261502,
+      "p99_seconds": 1.261502,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.747268553482862,
+      "queue_wait_seconds": [
+        0.662166,
+        0.173305,
+        0.110032,
+        0.150913
+      ],
+      "worker_seconds_per_job": 0.6025000214576721,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "37bb5c42-1c6e-45f8-8ea3-94ea619d8a57",
+          "latency": 1.261502,
+          "queue_wait": 0.662166
+        },
+        {
+          "job_id": "33cc4082-1980-44e1-bfc5-c05bab47dc3b",
+          "latency": 0.774149,
+          "queue_wait": 0.173305
+        },
+        {
+          "job_id": "19b261ff-7358-4ca1-a774-f231f6d8a2b0",
+          "latency": 0.711958,
+          "queue_wait": 0.110032
+        },
+        {
+          "job_id": "c2bec998-fca3-4e4d-95cd-242c42920234",
+          "latency": 0.757084,
+          "queue_wait": 0.150913
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-fl6n_zl0",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.26316,
+      "p95_seconds": 1.299745,
+      "p99_seconds": 1.299745,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.580514327548433,
+      "queue_wait_seconds": [
+        0.108681,
+        0.666832,
+        0.146752,
+        0.176846
+      ],
+      "worker_seconds_per_job": 0.8837499618530273,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.020509004592895508
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "5b05d983-c177-4f4b-b869-1b822eed6eb0",
+          "latency": 0.709698,
+          "queue_wait": 0.108681
+        },
+        {
+          "job_id": "812d52fc-7fea-4f19-aef2-d298e1169515",
+          "latency": 1.26316,
+          "queue_wait": 0.666832
+        },
+        {
+          "job_id": "44798041-97ed-4b57-b65a-d81fb83d00a4",
+          "latency": 0.747855,
+          "queue_wait": 0.146752
+        },
+        {
+          "job_id": "d16d5c30-c0fb-4f80-a35d-8abc9e966d66",
+          "latency": 1.299745,
+          "queue_wait": 0.176846
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-odpgzdap",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 5,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.828146,
+      "p95_seconds": 1.358142,
+      "p99_seconds": 1.358142,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5391868646090576,
+      "queue_wait_seconds": [
+        0.175972,
+        0.710929,
+        0.123718,
+        0.158334
+      ],
+      "worker_seconds_per_job": 0.6527499556541443,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.0280001163482666,
+        0.03800010681152344,
+        0.02200007438659668,
+        0.03299999237060547,
+        0.02500009536743164,
+        0.03899979591369629,
+        0.023000001907348633,
+        0.03400015830993652
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "f64202b8-bfee-48cc-8be9-dd538f6b7d10",
+          "latency": 0.828146,
+          "queue_wait": 0.175972
+        },
+        {
+          "job_id": "12e9c5e6-4b2e-47b6-94c9-79f16f4298ae",
+          "latency": 1.358142,
+          "queue_wait": 0.710929
+        },
+        {
+          "job_id": "a8791580-1eb9-405c-8257-99f727c4092e",
+          "latency": 0.778154,
+          "queue_wait": 0.123718
+        },
+        {
+          "job_id": "fb66a9c8-e7a7-4188-b7a4-78e89837e054",
+          "latency": 0.813178,
+          "queue_wait": 0.158334
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-d0wb0smo",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 5,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.362501,
+      "p95_seconds": 5.353624,
+      "p99_seconds": 5.353624,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.7178245240724369,
+      "queue_wait_seconds": [
+        0.175641,
+        0.11465,
+        0.710373,
+        0.149569
+      ],
+      "worker_seconds_per_job": 1.7840000987052917,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.023999929428100586,
+        0.031999826431274414,
+        0.023999929428100586,
+        0.03299999237060547,
+        0.02500009536743164,
+        0.03599977493286133,
+        0.024000167846679688,
+        0.032000064849853516
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "50f3effa-cb71-40fe-a82d-3e5fc2795309",
+          "latency": 5.353624,
+          "queue_wait": 0.175641
+        },
+        {
+          "job_id": "0d1e06d5-8366-4282-a042-98c7defd36c4",
+          "latency": 0.767374,
+          "queue_wait": 0.11465
+        },
+        {
+          "job_id": "18a1c55e-b4c5-4e7d-abae-d47082966b09",
+          "latency": 1.362501,
+          "queue_wait": 0.710373
+        },
+        {
+          "job_id": "f602382a-2361-497d-824b-9cff6632b0cf",
+          "latency": 0.800959,
+          "queue_wait": 0.149569
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-1wg_siqf",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 5,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.818655,
+      "p95_seconds": 1.367106,
+      "p99_seconds": 1.367106,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.542841599792204,
+      "queue_wait_seconds": [
+        0.175478,
+        0.151347,
+        0.716084,
+        0.1151
+      ],
+      "worker_seconds_per_job": 0.6449999809265137,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.02200007438659668,
+        0.032000064849853516,
+        0.023999929428100586,
+        0.03099989891052246,
+        0.023000001907348633,
+        0.03500008583068848,
+        0.023000001907348633,
+        0.03299999237060547
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "19a4d0bb-d72d-418c-860c-44359b369f62",
+          "latency": 0.818655,
+          "queue_wait": 0.175478
+        },
+        {
+          "job_id": "cb720823-2081-4032-b6e0-47797e782095",
+          "latency": 0.795054,
+          "queue_wait": 0.151347
+        },
+        {
+          "job_id": "fd6f1ed1-2944-49f4-b42a-57e4d640f8d6",
+          "latency": 1.367106,
+          "queue_wait": 0.716084
+        },
+        {
+          "job_id": "5095089b-074a-4c9f-b313-6851f060e638",
+          "latency": 0.757078,
+          "queue_wait": 0.1151
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-9bqvrhtu",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 5,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.368689,
+      "p95_seconds": 1.414133,
+      "p99_seconds": 1.414133,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.4073982381174295,
+      "queue_wait_seconds": [
+        0.170348,
+        0.133371,
+        0.723552,
+        0.169371
+      ],
+      "worker_seconds_per_job": 0.9819999933242798,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 19189,
+      "checkpoint_publish_seconds": [
+        0.023999929428100586,
+        0.03099989891052246,
+        0.023000001907348633,
+        0.031999826431274414,
+        0.026000022888183594,
+        0.03099989891052246,
+        0.023999929428100586,
+        0.031999826431274414,
+        0.02200007438659668
+      ],
+      "loser_cancellation_seconds": [
+        0.10306191444396973
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "5b17c07e-7799-4f1f-b74f-1ad750a0c062",
+          "latency": 1.414133,
+          "queue_wait": 0.170348
+        },
+        {
+          "job_id": "2ef5be37-2ef8-4249-96e5-a24994d530fe",
+          "latency": 0.779366,
+          "queue_wait": 0.133371
+        },
+        {
+          "job_id": "af41831c-3cef-42e9-9b2a-57af95908e74",
+          "latency": 1.368689,
+          "queue_wait": 0.723552
+        },
+        {
+          "job_id": "e3b2bd62-ce9b-4a2d-bb45-a6876cd63217",
+          "latency": 0.817884,
+          "queue_wait": 0.169371
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-cnreq25g",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 5,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.821196,
+      "p95_seconds": 1.359414,
+      "p99_seconds": 1.359414,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5539671992992816,
+      "queue_wait_seconds": [
+        0.148986,
+        0.110481,
+        0.712259,
+        0.174586
+      ],
+      "worker_seconds_per_job": 0.6492500305175781,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.023000001907348633,
+        0.03099989891052246,
+        0.024000167846679688,
+        0.03600001335144043,
+        0.023000001907348633,
+        0.03299999237060547,
+        0.023000001907348633,
+        0.03399991989135742
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "52afc757-b458-4a0d-840b-33ad632b8a54",
+          "latency": 0.800635,
+          "queue_wait": 0.148986
+        },
+        {
+          "job_id": "1ec97fbf-aa03-493c-b07e-5942957ce30e",
+          "latency": 0.761129,
+          "queue_wait": 0.110481
+        },
+        {
+          "job_id": "a3ec6fbb-e44b-44e6-b9cb-955b2850dc3c",
+          "latency": 1.359414,
+          "queue_wait": 0.712259
+        },
+        {
+          "job_id": "6e7b80a9-4e10-4ba5-8ae7-7a59c336f137",
+          "latency": 0.821196,
+          "queue_wait": 0.174586
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-kmksa3mr",
+      "repeat": 0
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 5,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.35451,
+      "p95_seconds": 1.390245,
+      "p99_seconds": 1.390245,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.4750484196663063,
+      "queue_wait_seconds": [
+        0.176159,
+        0.11089,
+        0.711717,
+        0.145805
+      ],
+      "worker_seconds_per_job": 0.9572499394416809,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 19189,
+      "checkpoint_publish_seconds": [
+        0.02200007438659668,
+        0.034999847412109375,
+        0.021999835968017578,
+        0.03099989891052246,
+        0.023000001907348633,
+        0.03500008583068848,
+        0.021000146865844727,
+        0.032000064849853516,
+        0.02200007438659668
+      ],
+      "loser_cancellation_seconds": [
+        0.030231952667236328
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "b21a0af1-97d4-4729-ae95-81df01b22b84",
+          "latency": 1.390245,
+          "queue_wait": 0.176159
+        },
+        {
+          "job_id": "02618b8a-538e-4b3a-86b3-4052837c44a1",
+          "latency": 0.761019,
+          "queue_wait": 0.11089
+        },
+        {
+          "job_id": "b7e2ff86-c54f-4a7f-bb45-ae1368dbadb6",
+          "latency": 1.35451,
+          "queue_wait": 0.711717
+        },
+        {
+          "job_id": "0967a34c-7031-41ac-93a4-8752d37c20ce",
+          "latency": 0.798277,
+          "queue_wait": 0.145805
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-rsth70vh",
+      "repeat": 0
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.76659,
+      "p95_seconds": 1.264604,
+      "p99_seconds": 1.264604,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6659975279458075,
+      "queue_wait_seconds": [
+        0.66393,
+        0.111284,
+        0.176649,
+        0.145215
+      ],
+      "worker_seconds_per_job": 0.5965000987052917,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "6399c31c-4395-43f9-bb45-a82bed1c0b10",
+          "latency": 1.264604,
+          "queue_wait": 0.66393
+        },
+        {
+          "job_id": "724b329d-f2cd-4afa-b717-d4ac7ee5ac1c",
+          "latency": 0.708209,
+          "queue_wait": 0.111284
+        },
+        {
+          "job_id": "791917ac-f94a-4b91-b954-57268d37a830",
+          "latency": 0.76659,
+          "queue_wait": 0.176649
+        },
+        {
+          "job_id": "dbc55df6-7199-4d79-a7d7-bef51bd09eac",
+          "latency": 0.743603,
+          "queue_wait": 0.145215
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-x_yhj11x",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.255946,
+      "p95_seconds": 5.294464,
+      "p99_seconds": 5.294464,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.70653764058566,
+      "queue_wait_seconds": [
+        0.17118,
+        0.152729,
+        0.110507,
+        0.661355
+      ],
+      "worker_seconds_per_job": 1.7289999723434448,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "78268984-ba6c-4039-8be6-cde295a20d31",
+          "latency": 5.294464,
+          "queue_wait": 0.17118
+        },
+        {
+          "job_id": "79cbb51a-9433-4170-8220-9ab91b99d425",
+          "latency": 0.751325,
+          "queue_wait": 0.152729
+        },
+        {
+          "job_id": "e73751e1-60a3-44eb-a005-c9540bd78ea0",
+          "latency": 0.709104,
+          "queue_wait": 0.110507
+        },
+        {
+          "job_id": "9abe3f7e-1cdb-4725-a67c-de495aa4dd2d",
+          "latency": 1.255946,
+          "queue_wait": 0.661355
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-giqqp9gy",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.767248,
+      "p95_seconds": 1.257765,
+      "p99_seconds": 1.257765,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6885106995966987,
+      "queue_wait_seconds": [
+        0.1651,
+        0.151601,
+        0.660533,
+        0.113821
+      ],
+      "worker_seconds_per_job": 0.5995000004768372,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "116483a7-c248-48bc-bb9a-8d8f6115b9d2",
+          "latency": 0.767248,
+          "queue_wait": 0.1651
+        },
+        {
+          "job_id": "5530ebe5-dc74-443d-81a6-509cf7e65bba",
+          "latency": 0.751981,
+          "queue_wait": 0.151601
+        },
+        {
+          "job_id": "4b24491a-438c-4acf-a5b1-415ec4d4e73f",
+          "latency": 1.257765,
+          "queue_wait": 0.660533
+        },
+        {
+          "job_id": "9916aa59-8c7e-4be6-a879-cc32efdc4b68",
+          "latency": 0.710971,
+          "queue_wait": 0.113821
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-5uqh2gzx",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.257275,
+      "p95_seconds": 1.295643,
+      "p99_seconds": 1.295643,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.538051231828333,
+      "queue_wait_seconds": [
+        0.116374,
+        0.664737,
+        0.170732,
+        0.156711
+      ],
+      "worker_seconds_per_job": 0.8800000548362732,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.020559072494506836
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "c93879e1-32cd-4944-b21d-45e18de23d91",
+          "latency": 0.711085,
+          "queue_wait": 0.116374
+        },
+        {
+          "job_id": "fd374392-87d8-46b1-aca5-786ed4899ad4",
+          "latency": 1.257275,
+          "queue_wait": 0.664737
+        },
+        {
+          "job_id": "b21c90e4-1bc6-456d-8d0d-6e762510fd2f",
+          "latency": 1.295643,
+          "queue_wait": 0.170732
+        },
+        {
+          "job_id": "3bc1100c-66a9-4b57-a990-b9bc2b778291",
+          "latency": 0.752182,
+          "queue_wait": 0.156711
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-b15d2j_n",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.777166,
+      "p95_seconds": 1.265209,
+      "p99_seconds": 1.265209,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.672791946735119,
+      "queue_wait_seconds": [
+        0.176283,
+        0.174346,
+        0.663067,
+        0.140993
+      ],
+      "worker_seconds_per_job": 0.6004999876022339,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "9da2a4dc-0807-47a7-8231-867352be02db",
+          "latency": 0.774896,
+          "queue_wait": 0.176283
+        },
+        {
+          "job_id": "1b0078de-ede1-4cc7-8429-1dd6f8b1c455",
+          "latency": 0.777166,
+          "queue_wait": 0.174346
+        },
+        {
+          "job_id": "89c8ee4e-f963-4914-9b15-ff685ebf2a9f",
+          "latency": 1.265209,
+          "queue_wait": 0.663067
+        },
+        {
+          "job_id": "d6ecd7cc-3640-4bbb-a9af-721a363f8db8",
+          "latency": 0.739546,
+          "queue_wait": 0.140993
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-l4kjlfob",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.256023,
+      "p95_seconds": 1.301487,
+      "p99_seconds": 1.301487,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.559973871062656,
+      "queue_wait_seconds": [
+        0.662147,
+        0.118781,
+        0.158211,
+        0.175103
+      ],
+      "worker_seconds_per_job": 0.8817499279975891,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.019733190536499023
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "47eff349-dd75-4c31-8d52-61e5b7e34d8a",
+          "latency": 1.256023,
+          "queue_wait": 0.662147
+        },
+        {
+          "job_id": "b32364df-2637-4163-8bb9-5016588380c0",
+          "latency": 0.71735,
+          "queue_wait": 0.118781
+        },
+        {
+          "job_id": "a5ec615f-6df8-42a1-92de-972f1903f181",
+          "latency": 0.754596,
+          "queue_wait": 0.158211
+        },
+        {
+          "job_id": "16c494fb-840d-40b2-80e9-703abb23bc2a",
+          "latency": 1.301487,
+          "queue_wait": 0.175103
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-540po1f3",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 1,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.046419,
+      "p95_seconds": 1.793282,
+      "p99_seconds": 1.793282,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.0172466346813027,
+      "queue_wait_seconds": [
+        0.110569,
+        0.917882,
+        0.148823,
+        0.175907
+      ],
+      "worker_seconds_per_job": 0.8677499890327454,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.01900005340576172,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.01900005340576172,
+        0.020999908447265625,
+        0.02500009536743164,
+        0.02500009536743164,
+        0.0280001163482666,
+        0.029000043869018555,
+        0.029999971389770508,
+        0.031999826431274414,
+        0.034999847412109375,
+        0.018000125885009766,
+        0.015999794006347656,
+        0.017999887466430664,
+        0.021000146865844727,
+        0.021000146865844727,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.026999950408935547,
+        0.0279998779296875,
+        0.03099989891052246,
+        0.031999826431274414,
+        0.03500008583068848,
+        0.014999866485595703,
+        0.023000001907348633,
+        0.017999887466430664,
+        0.01900005340576172,
+        0.021000146865844727,
+        0.024000167846679688,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.03099989891052246,
+        0.03299999237060547,
+        0.03399991989135742,
+        0.037999868392944336,
+        0.016000032424926758,
+        0.017000198364257812,
+        0.018999814987182617,
+        0.019999980926513672,
+        0.021999835968017578,
+        0.02499985694885254,
+        0.026000022888183594,
+        0.026999950408935547,
+        0.029000043869018555,
+        0.03400015830993652,
+        0.03299999237060547,
+        0.03600001335144043
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "7bb82bb3-2bda-4132-bf78-27107b469fc0",
+          "latency": 0.972867,
+          "queue_wait": 0.110569
+        },
+        {
+          "job_id": "ea631b7e-20a2-4ccb-9cf1-bcd3c33b8993",
+          "latency": 1.793282,
+          "queue_wait": 0.917882
+        },
+        {
+          "job_id": "5aa583e9-9d5c-4dae-8bd8-f6be3b320d26",
+          "latency": 1.008434,
+          "queue_wait": 0.148823
+        },
+        {
+          "job_id": "b633c8fc-4b88-4bda-881e-923288b024a7",
+          "latency": 1.046419,
+          "queue_wait": 0.175907
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-dbxaq1l5",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 1,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.788646,
+      "p95_seconds": 5.57321,
+      "p99_seconds": 5.57321,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.6905641834798083,
+      "queue_wait_seconds": [
+        0.919824,
+        0.172579,
+        0.11883,
+        0.154538
+      ],
+      "worker_seconds_per_job": 2.0015000104904175,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.016000032424926758,
+        0.016000032424926758,
+        0.01699995994567871,
+        0.020000219345092773,
+        0.021999835968017578,
+        0.024000167846679688,
+        0.03099989891052246,
+        0.0279998779296875,
+        0.029000043869018555,
+        0.03299999237060547,
+        0.03299999237060547,
+        0.03599977493286133,
+        0.013000011444091797,
+        0.01699995994567871,
+        0.01900005340576172,
+        0.019999980926513672,
+        0.023000001907348633,
+        0.023000001907348633,
+        0.026000022888183594,
+        0.029000043869018555,
+        0.031000137329101562,
+        0.03000020980834961,
+        0.03399991989135742,
+        0.037000179290771484,
+        0.016000032424926758,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.01900005340576172,
+        0.021999835968017578,
+        0.02500009536743164,
+        0.03299999237060547,
+        0.026999950408935547,
+        0.0279998779296875,
+        0.03099989891052246,
+        0.03299999237060547,
+        0.03599977493286133,
+        0.015000104904174805,
+        0.020999908447265625,
+        0.01900005340576172,
+        0.020999908447265625,
+        0.023000001907348633,
+        0.02499985694885254,
+        0.026000022888183594,
+        0.029999971389770508,
+        0.029999971389770508,
+        0.031000137329101562,
+        0.03500008583068848,
+        0.03500008583068848
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "3150d1f5-a7c4-4283-b439-186769dc8e67",
+          "latency": 1.788646,
+          "queue_wait": 0.919824
+        },
+        {
+          "job_id": "e921619b-c529-44b4-b6c4-5d6e18e399d6",
+          "latency": 5.57321,
+          "queue_wait": 0.172579
+        },
+        {
+          "job_id": "90e05a89-79a1-4e23-875b-b1519bee5de8",
+          "latency": 0.985651,
+          "queue_wait": 0.11883
+        },
+        {
+          "job_id": "97e0b808-68d7-4eca-bb13-be4f80a88909",
+          "latency": 1.022598,
+          "queue_wait": 0.154538
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-he820nn9",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 1,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.049625,
+      "p95_seconds": 1.79221,
+      "p99_seconds": 1.79221,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 1.8081542157068624,
+      "queue_wait_seconds": [
+        0.922667,
+        0.141658,
+        0.148893,
+        0.185556
+      ],
+      "worker_seconds_per_job": 0.8687500357627869,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.016000032424926758,
+        0.021999835968017578,
+        0.019999980926513672,
+        0.021000146865844727,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.029000043869018555,
+        0.031000137329101562,
+        0.03299999237060547,
+        0.03399991989135742,
+        0.01399993896484375,
+        0.017999887466430664,
+        0.017999887466430664,
+        0.020000219345092773,
+        0.023999929428100586,
+        0.02499985694885254,
+        0.023999929428100586,
+        0.0280001163482666,
+        0.029000043869018555,
+        0.03400015830993652,
+        0.034999847412109375,
+        0.03600001335144043,
+        0.01699995994567871,
+        0.015000104904174805,
+        0.01699995994567871,
+        0.020999908447265625,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.026999950408935547,
+        0.0279998779296875,
+        0.029000043869018555,
+        0.032000064849853516,
+        0.03400015830993652,
+        0.03299999237060547,
+        0.01399993896484375,
+        0.018000125885009766,
+        0.020999908447265625,
+        0.019999980926513672,
+        0.023000001907348633,
+        0.02500009536743164,
+        0.026999950408935547,
+        0.026999950408935547,
+        0.031000137329101562,
+        0.03399991989135742,
+        0.034999847412109375,
+        0.03400015830993652
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "6aa81ba5-d9f3-4c26-b4c7-fb871f66bebb",
+          "latency": 1.79221,
+          "queue_wait": 0.922667
+        },
+        {
+          "job_id": "e98937d7-109e-43e0-a0da-e9a48e48848c",
+          "latency": 1.015133,
+          "queue_wait": 0.141658
+        },
+        {
+          "job_id": "d0dbc4d7-0ab1-4dfd-82f6-bce88dc6144a",
+          "latency": 1.016893,
+          "queue_wait": 0.148893
+        },
+        {
+          "job_id": "f4a0ff54-3325-4f69-9537-0b5f6a89f0c9",
+          "latency": 1.049625,
+          "queue_wait": 0.185556
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-vsc5mqnw",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 1,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.603085,
+      "p95_seconds": 1.783699,
+      "p99_seconds": 1.783699,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.0069268971474887,
+      "queue_wait_seconds": [
+        0.175438,
+        0.917806,
+        0.111638,
+        0.146797
+      ],
+      "worker_seconds_per_job": 1.175499975681305,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 94341,
+      "checkpoint_publish_seconds": [
+        0.017000198364257812,
+        0.017999887466430664,
+        0.017000198364257812,
+        0.019999980926513672,
+        0.02200007438659668,
+        0.023999929428100586,
+        0.029999971389770508,
+        0.026999950408935547,
+        0.029999971389770508,
+        0.03299999237060547,
+        0.03500008583068848,
+        0.03600001335144043,
+        0.023999929428100586,
+        0.023999929428100586,
+        0.0280001163482666,
+        0.031000137329101562,
+        0.03299999237060547,
+        0.03299999237060547,
+        0.034999847412109375,
+        0.037999868392944336,
+        0.01699995994567871,
+        0.016000032424926758,
+        0.018000125885009766,
+        0.01900005340576172,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.02499985694885254,
+        0.029999971389770508,
+        0.029999971389770508,
+        0.032000064849853516,
+        0.03400015830993652,
+        0.03600001335144043,
+        0.01399993896484375,
+        0.01699995994567871,
+        0.01900005340576172,
+        0.021000146865844727,
+        0.023000001907348633,
+        0.023999929428100586,
+        0.02500009536743164,
+        0.02700018882751465,
+        0.029999971389770508,
+        0.03099989891052246,
+        0.03600001335144043,
+        0.03800010681152344,
+        0.017000198364257812,
+        0.016000032424926758,
+        0.018000125885009766,
+        0.02200007438659668,
+        0.02299976348876953
+      ],
+      "loser_cancellation_seconds": [
+        0.02014303207397461
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "dead9b47-fddd-42c1-9cf5-cad3e0fbd352",
+          "latency": 1.603085,
+          "queue_wait": 0.175438
+        },
+        {
+          "job_id": "47a2372c-130a-4437-80a3-ecc1151b4c6a",
+          "latency": 1.783699,
+          "queue_wait": 0.917806
+        },
+        {
+          "job_id": "23a9f5f8-3698-43c5-a7be-47375de51086",
+          "latency": 0.980997,
+          "queue_wait": 0.111638
+        },
+        {
+          "job_id": "4e304cdc-9eac-4e5e-a817-10c255d81198",
+          "latency": 1.017768,
+          "queue_wait": 0.146797
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-14gph9zf",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 1,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.032784,
+      "p95_seconds": 1.800186,
+      "p99_seconds": 1.800186,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 1.954919596143723,
+      "queue_wait_seconds": [
+        0.170519,
+        0.164813,
+        0.131762,
+        0.928823
+      ],
+      "worker_seconds_per_job": 0.8634998798370361,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 92820,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.015000104904174805,
+        0.01699995994567871,
+        0.018999814987182617,
+        0.02200007438659668,
+        0.02500009536743164,
+        0.02499985694885254,
+        0.028999805450439453,
+        0.029000043869018555,
+        0.031000137329101562,
+        0.03299999237060547,
+        0.03600001335144043,
+        0.01900005340576172,
+        0.016000032424926758,
+        0.018000125885009766,
+        0.020999908447265625,
+        0.021000146865844727,
+        0.023999929428100586,
+        0.02499985694885254,
+        0.0279998779296875,
+        0.03000020980834961,
+        0.03099989891052246,
+        0.03299999237060547,
+        0.03500008583068848,
+        0.01399993896484375,
+        0.020999908447265625,
+        0.017999887466430664,
+        0.019999980926513672,
+        0.02200007438659668,
+        0.024000167846679688,
+        0.02500009536743164,
+        0.0279998779296875,
+        0.029999971389770508,
+        0.03299999237060547,
+        0.03299999237060547,
+        0.03600001335144043,
+        0.015000104904174805,
+        0.020999908447265625,
+        0.01699995994567871,
+        0.021000146865844727,
+        0.023000001907348633,
+        0.023000001907348633,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.0279998779296875,
+        0.028999805450439453,
+        0.032000064849853516,
+        0.03600001335144043
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "0156cfe8-eb31-486e-9b44-7ba4a740b4ec",
+          "latency": 1.032784,
+          "queue_wait": 0.170519
+        },
+        {
+          "job_id": "42823911-cbe3-419e-82da-8035e5d9a8a4",
+          "latency": 1.026509,
+          "queue_wait": 0.164813
+        },
+        {
+          "job_id": "6e957f97-c15b-48d1-a2ec-ecdb7a6bee5c",
+          "latency": 0.988304,
+          "queue_wait": 0.131762
+        },
+        {
+          "job_id": "81926839-70c4-4ce3-9e71-83794e6e5403",
+          "latency": 1.800186,
+          "queue_wait": 0.928823
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-1hinyy87",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 1,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.60684,
+      "p95_seconds": 1.786985,
+      "p99_seconds": 1.786985,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 1.971028977417534,
+      "queue_wait_seconds": [
+        0.175167,
+        0.148968,
+        0.916362,
+        0.110058
+      ],
+      "worker_seconds_per_job": 1.1772499680519104,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 94341,
+      "checkpoint_publish_seconds": [
+        0.016000032424926758,
+        0.016000032424926758,
+        0.017999887466430664,
+        0.020000219345092773,
+        0.020999908447265625,
+        0.02499985694885254,
+        0.026000022888183594,
+        0.03099989891052246,
+        0.03000020980834961,
+        0.032000064849853516,
+        0.03399991989135742,
+        0.034999847412109375,
+        0.024000167846679688,
+        0.026999950408935547,
+        0.0279998779296875,
+        0.03099989891052246,
+        0.031999826431274414,
+        0.03299999237060547,
+        0.03600001335144043,
+        0.03600001335144043,
+        0.017000198364257812,
+        0.016000032424926758,
+        0.018000125885009766,
+        0.019999980926513672,
+        0.02500009536743164,
+        0.0279998779296875,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.029999971389770508,
+        0.032000064849853516,
+        0.03299999237060547,
+        0.03399991989135742,
+        0.01399993896484375,
+        0.017000198364257812,
+        0.018999814987182617,
+        0.019999980926513672,
+        0.029000043869018555,
+        0.023999929428100586,
+        0.026000022888183594,
+        0.026999950408935547,
+        0.0279998779296875,
+        0.031999826431274414,
+        0.03400015830993652,
+        0.03600001335144043,
+        0.014999866485595703,
+        0.01900005340576172,
+        0.01900005340576172,
+        0.021000146865844727,
+        0.02200007438659668
+      ],
+      "loser_cancellation_seconds": [
+        0.01870417594909668
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "08c4cf32-e671-4640-b14a-52f90cf49d6e",
+          "latency": 1.60684,
+          "queue_wait": 0.175167
+        },
+        {
+          "job_id": "b3c9f5ec-caba-4e72-a104-9235de594019",
+          "latency": 1.018389,
+          "queue_wait": 0.148968
+        },
+        {
+          "job_id": "486937f9-1a27-42ac-9984-dce3df57ac48",
+          "latency": 1.786985,
+          "queue_wait": 0.916362
+        },
+        {
+          "job_id": "8700b924-95fc-400b-beb5-66ba35e5952e",
+          "latency": 0.980977,
+          "queue_wait": 0.110058
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-5grh898v",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.770908,
+      "p95_seconds": 1.256791,
+      "p99_seconds": 1.256791,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.66003124532641,
+      "queue_wait_seconds": [
+        0.659484,
+        0.173431,
+        0.113876,
+        0.150651
+      ],
+      "worker_seconds_per_job": 0.5997499227523804,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "2b608c20-69b2-4966-bbca-ca0a4aa1af82",
+          "latency": 1.256791,
+          "queue_wait": 0.659484
+        },
+        {
+          "job_id": "a93925d1-fa6a-44ae-b40c-2d61a6578108",
+          "latency": 0.770908,
+          "queue_wait": 0.173431
+        },
+        {
+          "job_id": "d3808ab3-f0ab-4665-9e77-39702ac8999f",
+          "latency": 0.713161,
+          "queue_wait": 0.113876
+        },
+        {
+          "job_id": "461b2dba-0983-422e-bc4f-23c445958d00",
+          "latency": 0.754035,
+          "queue_wait": 0.150651
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-rwxfwi4e",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.271217,
+      "p95_seconds": 5.303978,
+      "p99_seconds": 5.303978,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.723101824412094,
+      "queue_wait_seconds": [
+        0.159701,
+        0.128831,
+        0.176121,
+        0.671584
+      ],
+      "worker_seconds_per_job": 1.731499969959259,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "390230ef-d8eb-4284-befe-3d66fc20c3ad",
+          "latency": 0.759974,
+          "queue_wait": 0.159701
+        },
+        {
+          "job_id": "c6e81a76-2f9e-437c-9faa-ea6c6907671d",
+          "latency": 0.725296,
+          "queue_wait": 0.128831
+        },
+        {
+          "job_id": "1455973e-d825-4cb8-b494-a5963db16373",
+          "latency": 5.303978,
+          "queue_wait": 0.176121
+        },
+        {
+          "job_id": "55d71677-cd11-488d-8b62-cb7715d44acc",
+          "latency": 1.271217,
+          "queue_wait": 0.671584
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-hv3ku0l0",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.852774,
+      "p95_seconds": 1.087115,
+      "p99_seconds": 1.087115,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5581055889715065,
+      "queue_wait_seconds": [
+        0.493558,
+        0.076122,
+        0.12413,
+        0.250085
+      ],
+      "worker_seconds_per_job": 0.5990000367164612,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "f9d46074-0ed7-48d3-8028-3fcfeca47f2d",
+          "latency": 1.087115,
+          "queue_wait": 0.493558
+        },
+        {
+          "job_id": "6e22ee4c-5239-4e43-8a11-66046dc25603",
+          "latency": 0.678978,
+          "queue_wait": 0.076122
+        },
+        {
+          "job_id": "0a622f54-5e95-4615-80c2-dfb5700c3d75",
+          "latency": 0.720144,
+          "queue_wait": 0.12413
+        },
+        {
+          "job_id": "7b4a1d7a-cab8-4618-bde8-98b32ce19861",
+          "latency": 0.852774,
+          "queue_wait": 0.250085
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-frq8h_cp",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.258516,
+      "p95_seconds": 1.29406,
+      "p99_seconds": 1.29406,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.616782098202375,
+      "queue_wait_seconds": [
+        0.174605,
+        0.661346,
+        0.110164,
+        0.149182
+      ],
+      "worker_seconds_per_job": 0.8812499642372131,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.025117874145507812
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "5f85b406-a0a9-4b8a-877e-55e131a1d2ed",
+          "latency": 1.29406,
+          "queue_wait": 0.174605
+        },
+        {
+          "job_id": "48a9624b-39d3-4986-8616-a9477421bcb9",
+          "latency": 1.258516,
+          "queue_wait": 0.661346
+        },
+        {
+          "job_id": "f07bf215-3b00-4f4d-a537-dcf2c5149b50",
+          "latency": 0.706076,
+          "queue_wait": 0.110164
+        },
+        {
+          "job_id": "baf6a15a-3e91-4d5f-8a15-bb4e70ec392e",
+          "latency": 0.745287,
+          "queue_wait": 0.149182
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-wohkc91e",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.76817,
+      "p95_seconds": 1.258871,
+      "p99_seconds": 1.258871,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.7223888242159484,
+      "queue_wait_seconds": [
+        0.66169,
+        0.109109,
+        0.148809,
+        0.174336
+      ],
+      "worker_seconds_per_job": 0.5985000133514404,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "fb1f3e34-9d17-4844-b740-7babcf836529",
+          "latency": 1.258871,
+          "queue_wait": 0.66169
+        },
+        {
+          "job_id": "10431874-d719-494b-b3a7-abcb52a914d6",
+          "latency": 0.707716,
+          "queue_wait": 0.109109
+        },
+        {
+          "job_id": "50ea7ba8-da20-49e7-9638-733c7917c837",
+          "latency": 0.751121,
+          "queue_wait": 0.148809
+        },
+        {
+          "job_id": "8d8462f6-b17a-46c0-b39e-4f6f0f811ac2",
+          "latency": 0.76817,
+          "queue_wait": 0.174336
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-vk1kprhr",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.255966,
+      "p95_seconds": 1.290561,
+      "p99_seconds": 1.290561,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5548376435518163,
+      "queue_wait_seconds": [
+        0.149323,
+        0.659473,
+        0.173862,
+        0.109988
+      ],
+      "worker_seconds_per_job": 0.8832499384880066,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.028287887573242188
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "45f7eee4-21c8-43de-97fc-90bf000edfad",
+          "latency": 0.749836,
+          "queue_wait": 0.149323
+        },
+        {
+          "job_id": "5f959906-5595-47ba-8219-5b99025222f8",
+          "latency": 1.255966,
+          "queue_wait": 0.659473
+        },
+        {
+          "job_id": "3b027f20-5ab9-4861-9a63-b0234182d3a4",
+          "latency": 1.290561,
+          "queue_wait": 0.173862
+        },
+        {
+          "job_id": "e20631db-0860-4704-94a1-d64c6ea9d668",
+          "latency": 0.712885,
+          "queue_wait": 0.109988
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-h2el6qgh",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 2,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.929411,
+      "p95_seconds": 1.553223,
+      "p99_seconds": 1.553223,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.296257185806177,
+      "queue_wait_seconds": [
+        0.148013,
+        0.813659,
+        0.178421,
+        0.108458
+      ],
+      "worker_seconds_per_job": 0.7420000433921814,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.019999980926513672,
+        0.023999929428100586,
+        0.029000043869018555,
+        0.029999971389770508,
+        0.03500008583068848,
+        0.01699995994567871,
+        0.019999980926513672,
+        0.024000167846679688,
+        0.02700018882751465,
+        0.032000064849853516,
+        0.03600001335144043,
+        0.019999980926513672,
+        0.020999908447265625,
+        0.023000001907348633,
+        0.0280001163482666,
+        0.029999971389770508,
+        0.034999847412109375,
+        0.018000125885009766,
+        0.021000146865844727,
+        0.024000167846679688,
+        0.02700018882751465,
+        0.032000064849853516,
+        0.040000200271606445
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "abea2cbb-5a42-4eff-9e2f-6e584bdbf44e",
+          "latency": 0.887957,
+          "queue_wait": 0.148013
+        },
+        {
+          "job_id": "e6e0555b-5b86-41ef-bd0a-65bc9e822ce8",
+          "latency": 1.553223,
+          "queue_wait": 0.813659
+        },
+        {
+          "job_id": "f963615b-e656-40da-97e6-9c39d135ae38",
+          "latency": 0.929411,
+          "queue_wait": 0.178421
+        },
+        {
+          "job_id": "d0ae231d-1a64-4d94-bcb8-c3cd491c2f90",
+          "latency": 0.846497,
+          "queue_wait": 0.108458
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-soqz13so",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 2,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.579874,
+      "p95_seconds": 5.448853,
+      "p99_seconds": 5.448853,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.703321215602299,
+      "queue_wait_seconds": [
+        0.173621,
+        0.118824,
+        0.825789,
+        0.154833
+      ],
+      "worker_seconds_per_job": 1.89724999666214,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.018000125885009766,
+        0.023999929428100586,
+        0.023999929428100586,
+        0.04399991035461426,
+        0.0409998893737793,
+        0.034999847412109375,
+        0.01900005340576172,
+        0.02200007438659668,
+        0.026999950408935547,
+        0.029000043869018555,
+        0.031999826431274414,
+        0.03500008583068848,
+        0.01900005340576172,
+        0.02200007438659668,
+        0.024000167846679688,
+        0.046000003814697266,
+        0.0409998893737793,
+        0.034999847412109375,
+        0.018000125885009766,
+        0.021000146865844727,
+        0.026000022888183594,
+        0.029000043869018555,
+        0.03299999237060547,
+        0.03500008583068848
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "e0c4168a-9db8-449a-8426-b21bf84cea8c",
+          "latency": 5.448853,
+          "queue_wait": 0.173621
+        },
+        {
+          "job_id": "00096b41-f1bc-457d-9efd-b4ef71f23b89",
+          "latency": 0.896557,
+          "queue_wait": 0.118824
+        },
+        {
+          "job_id": "b1da297e-f5af-4216-89e2-552178ba0f40",
+          "latency": 1.579874,
+          "queue_wait": 0.825789
+        },
+        {
+          "job_id": "0d3c4383-ac05-423f-8357-be4359610642",
+          "latency": 0.935568,
+          "queue_wait": 0.154833
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-dwoocb2a",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 2,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.924191,
+      "p95_seconds": 1.552641,
+      "p99_seconds": 1.552641,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.260280636714253,
+      "queue_wait_seconds": [
+        0.111518,
+        0.150691,
+        0.174046,
+        0.813168
+      ],
+      "worker_seconds_per_job": 0.7427499890327454,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.020000219345092773,
+        0.023999929428100586,
+        0.0279998779296875,
+        0.03099989891052246,
+        0.034999847412109375,
+        0.017999887466430664,
+        0.021000146865844727,
+        0.023000001907348633,
+        0.026999950408935547,
+        0.03299999237060547,
+        0.034999847412109375,
+        0.018999814987182617,
+        0.01900005340576172,
+        0.023000001907348633,
+        0.028999805450439453,
+        0.03099989891052246,
+        0.034999847412109375,
+        0.018000125885009766,
+        0.020999908447265625,
+        0.023999929428100586,
+        0.029999971389770508,
+        0.03399991989135742,
+        0.037000179290771484
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "d41dd1c0-52e8-47e5-bc2c-345fd6d9ec08",
+          "latency": 0.850562,
+          "queue_wait": 0.111518
+        },
+        {
+          "job_id": "04d6e4bc-a5ee-4c4b-98a7-3cf6942414b2",
+          "latency": 0.888742,
+          "queue_wait": 0.150691
+        },
+        {
+          "job_id": "6ee3d4ba-b466-41d0-9e20-d6f860e6bbc4",
+          "latency": 0.924191,
+          "queue_wait": 0.174046
+        },
+        {
+          "job_id": "c0979ab6-6aad-4c6a-9f50-745014e00b56",
+          "latency": 1.552641,
+          "queue_wait": 0.813168
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-itlkrh6x",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 2,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.398973,
+      "p95_seconds": 1.560769,
+      "p99_seconds": 1.560769,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.17129744782967,
+      "queue_wait_seconds": [
+        0.818341,
+        0.170302,
+        0.118888,
+        0.158088
+      ],
+      "worker_seconds_per_job": 1.0077499151229858,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.01699995994567871,
+        0.023000001907348633,
+        0.023000001907348633,
+        0.02700018882751465,
+        0.03400015830993652,
+        0.03800010681152344,
+        0.016000032424926758,
+        0.019999980926513672,
+        0.02500009536743164,
+        0.026999950408935547,
+        0.03299999237060547,
+        0.039999961853027344,
+        0.01699995994567871,
+        0.026000022888183594,
+        0.023999929428100586,
+        0.0280001163482666,
+        0.032000064849853516,
+        0.03800010681152344,
+        0.026999950408935547,
+        0.029000043869018555,
+        0.03299999237060547,
+        0.03800010681152344,
+        0.01699995994567871,
+        0.021999835968017578
+      ],
+      "loser_cancellation_seconds": [
+        0.0209810733795166
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "03626419-534c-4b35-b6fb-fc26bf9ed2ea",
+          "latency": 1.560769,
+          "queue_wait": 0.818341
+        },
+        {
+          "job_id": "4e11aec4-7063-49b3-a6da-67d0d688027d",
+          "latency": 1.398973,
+          "queue_wait": 0.170302
+        },
+        {
+          "job_id": "65099ad4-c14b-4970-986d-9aebf9b5ad66",
+          "latency": 0.867755,
+          "queue_wait": 0.118888
+        },
+        {
+          "job_id": "d22f9e4f-3116-4900-b5d6-4f5d467043e2",
+          "latency": 0.907985,
+          "queue_wait": 0.158088
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-vaoi84oz",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 2,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.941601,
+      "p95_seconds": 1.572909,
+      "p99_seconds": 1.572909,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.208942130855602,
+      "queue_wait_seconds": [
+        0.150925,
+        0.174596,
+        0.111951,
+        0.815829
+      ],
+      "worker_seconds_per_job": 0.7564999461174011,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.020999908447265625,
+        0.023999929428100586,
+        0.02700018882751465,
+        0.0409998893737793,
+        0.034999847412109375,
+        0.01699995994567871,
+        0.023999929428100586,
+        0.02499985694885254,
+        0.029000043869018555,
+        0.03400015830993652,
+        0.03800010681152344,
+        0.018000125885009766,
+        0.021000146865844727,
+        0.023999929428100586,
+        0.0280001163482666,
+        0.04200005531311035,
+        0.034999847412109375,
+        0.018999814987182617,
+        0.021999835968017578,
+        0.026999950408935547,
+        0.03600001335144043,
+        0.034999847412109375,
+        0.0409998893737793
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "9a93da85-db8f-4ffd-aa4a-573d3f4788ad",
+          "latency": 0.900897,
+          "queue_wait": 0.150925
+        },
+        {
+          "job_id": "dee41091-4e1e-41ac-9ea0-e42f971e310a",
+          "latency": 0.941601,
+          "queue_wait": 0.174596
+        },
+        {
+          "job_id": "2c7fe1ca-5067-4b4c-ba18-0ff50d1f55a3",
+          "latency": 0.862891,
+          "queue_wait": 0.111951
+        },
+        {
+          "job_id": "4875fb08-283b-4f3c-91f9-49a222fa05df",
+          "latency": 1.572909,
+          "queue_wait": 0.815829
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-27t8mh7_",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 2,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.395042,
+      "p95_seconds": 1.556543,
+      "p99_seconds": 1.556543,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.2629383542846226,
+      "queue_wait_seconds": [
+        0.115003,
+        0.81439,
+        0.17503,
+        0.151496
+      ],
+      "worker_seconds_per_job": 1.0030000805854797,
+      "segments_recomputed": 1,
+      "checkpoint_bytes": 49712,
+      "checkpoint_publish_seconds": [
+        0.017999887466430664,
+        0.019999980926513672,
+        0.023000001907348633,
+        0.0279998779296875,
+        0.03099989891052246,
+        0.03500008583068848,
+        0.017999887466430664,
+        0.021999835968017578,
+        0.023999929428100586,
+        0.03000020980834961,
+        0.03299999237060547,
+        0.03500008583068848,
+        0.019999980926513672,
+        0.01900005340576172,
+        0.023000001907348633,
+        0.026000022888183594,
+        0.032000064849853516,
+        0.03600001335144043,
+        0.026000022888183594,
+        0.0279998779296875,
+        0.03399991989135742,
+        0.03699994087219238,
+        0.01699995994567871,
+        0.020000219345092773
+      ],
+      "loser_cancellation_seconds": [
+        0.02999591827392578
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 49,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "293ae58f-73c9-48e3-9892-c1fe16d29911",
+          "latency": 0.855072,
+          "queue_wait": 0.115003
+        },
+        {
+          "job_id": "9ed59056-4172-4307-b5f0-9269f34f6955",
+          "latency": 1.556543,
+          "queue_wait": 0.81439
+        },
+        {
+          "job_id": "f610a6a9-e9dd-44f9-bb15-9f2aa82f4783",
+          "latency": 1.395042,
+          "queue_wait": 0.17503
+        },
+        {
+          "job_id": "3c3c9465-760e-4bd9-aa94-3d2ccaf579e2",
+          "latency": 0.894588,
+          "queue_wait": 0.151496
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-dvqpuk3p",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.769556,
+      "p95_seconds": 1.269142,
+      "p99_seconds": 1.269142,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.679720122904175,
+      "queue_wait_seconds": [
+        0.673988,
+        0.123738,
+        0.175543,
+        0.159393
+      ],
+      "worker_seconds_per_job": 0.5954999923706055,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "7d9bece6-17e6-49c6-84a4-054571c77974",
+          "latency": 1.269142,
+          "queue_wait": 0.673988
+        },
+        {
+          "job_id": "61b32993-4d4c-44f9-990b-add29993eb06",
+          "latency": 0.716171,
+          "queue_wait": 0.123738
+        },
+        {
+          "job_id": "2849501d-9ee5-4081-9ece-6205f55fd953",
+          "latency": 0.769556,
+          "queue_wait": 0.175543
+        },
+        {
+          "job_id": "e592dc2c-9731-4bc2-a50c-1e7c4dbd3e4b",
+          "latency": 0.757326,
+          "queue_wait": 0.159393
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-0jlju6r_",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.255269,
+      "p95_seconds": 5.297465,
+      "p99_seconds": 5.297465,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.7225157740592096,
+      "queue_wait_seconds": [
+        0.111857,
+        0.147938,
+        0.174544,
+        0.661166
+      ],
+      "worker_seconds_per_job": 1.72775000333786,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "d126cf72-9c48-479c-bef3-ffed2846daca",
+          "latency": 0.707726,
+          "queue_wait": 0.111857
+        },
+        {
+          "job_id": "377321fe-ef2c-46b9-876b-9b834d07b58b",
+          "latency": 0.745444,
+          "queue_wait": 0.147938
+        },
+        {
+          "job_id": "83a7951e-31e3-4f88-8bf6-51e4989aed91",
+          "latency": 5.297465,
+          "queue_wait": 0.174544
+        },
+        {
+          "job_id": "64e10885-ec78-45cc-b938-118d075ed9fd",
+          "latency": 1.255269,
+          "queue_wait": 0.661166
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-h7pt3hrj",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.760455,
+      "p95_seconds": 1.257446,
+      "p99_seconds": 1.257446,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.7145087155387495,
+      "queue_wait_seconds": [
+        0.16113,
+        0.661126,
+        0.117009,
+        0.163204
+      ],
+      "worker_seconds_per_job": 0.5972499847412109,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "37b9af22-0775-4b5b-b702-bbea0ad3f713",
+          "latency": 0.759268,
+          "queue_wait": 0.16113
+        },
+        {
+          "job_id": "83283200-7604-4000-8abe-4e5519ba3131",
+          "latency": 1.257446,
+          "queue_wait": 0.661126
+        },
+        {
+          "job_id": "67f96b36-28ab-462d-abf7-af6ef4314c39",
+          "latency": 0.711567,
+          "queue_wait": 0.117009
+        },
+        {
+          "job_id": "3e84c26f-f4c3-47d0-b6e4-b2839949c817",
+          "latency": 0.760455,
+          "queue_wait": 0.163204
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-zm7fg4ri",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.256142,
+      "p95_seconds": 1.292377,
+      "p99_seconds": 1.292377,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.6411547423297543,
+      "queue_wait_seconds": [
+        0.110425,
+        0.661882,
+        0.145322,
+        0.176827
+      ],
+      "worker_seconds_per_job": 0.8799999356269836,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.02713608741760254
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "8b06e4a9-87e7-43ed-94b4-0b8d445d6b10",
+          "latency": 0.705754,
+          "queue_wait": 0.110425
+        },
+        {
+          "job_id": "da7e09fa-1fac-48e0-b1a7-09ffc35818de",
+          "latency": 1.256142,
+          "queue_wait": 0.661882
+        },
+        {
+          "job_id": "5b67aa6a-43a4-4c1c-b4e7-8d7372a86d29",
+          "latency": 0.740731,
+          "queue_wait": 0.145322
+        },
+        {
+          "job_id": "d6d2da13-48c1-41e0-9330-598e6a1d05b7",
+          "latency": 1.292377,
+          "queue_wait": 0.176827
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-twyl2zpb",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.767208,
+      "p95_seconds": 1.255929,
+      "p99_seconds": 1.255929,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.738634454598123,
+      "queue_wait_seconds": [
+        0.172687,
+        0.153477,
+        0.662864,
+        0.112297
+      ],
+      "worker_seconds_per_job": 0.5950000286102295,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "81866435-5601-404b-aea2-a03877961735",
+          "latency": 0.767208,
+          "queue_wait": 0.172687
+        },
+        {
+          "job_id": "78c2edb3-494c-469a-91a1-bdecb2a83a2d",
+          "latency": 0.748704,
+          "queue_wait": 0.153477
+        },
+        {
+          "job_id": "1d1f6489-81a0-4f3b-a99a-3884f3953472",
+          "latency": 1.255929,
+          "queue_wait": 0.662864
+        },
+        {
+          "job_id": "2607fca4-eab0-4cfd-8520-35722197165c",
+          "latency": 0.70884,
+          "queue_wait": 0.112297
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-1950wp9b",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 0,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.259397,
+      "p95_seconds": 1.29819,
+      "p99_seconds": 1.29819,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.5256120534639344,
+      "queue_wait_seconds": [
+        0.168185,
+        0.661874,
+        0.119294,
+        0.156312
+      ],
+      "worker_seconds_per_job": 0.8827500343322754,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 0,
+      "checkpoint_publish_seconds": [],
+      "loser_cancellation_seconds": [
+        0.015511035919189453
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "feab9418-d766-4321-aa5c-a61dae90a5b6",
+          "latency": 1.29819,
+          "queue_wait": 0.168185
+        },
+        {
+          "job_id": "a4fd7f0c-8f70-4361-b40d-1d200dfa7d5c",
+          "latency": 1.259397,
+          "queue_wait": 0.661874
+        },
+        {
+          "job_id": "e9739191-8e4c-48d1-98d1-60c9bf0dce6d",
+          "latency": 0.71924,
+          "queue_wait": 0.119294
+        },
+        {
+          "job_id": "e531a4e0-e8f8-4d84-bb52-cf6f2a6d5426",
+          "latency": 0.755672,
+          "queue_wait": 0.156312
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-h1tguol7",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 5,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 0.820752,
+      "p95_seconds": 1.361429,
+      "p99_seconds": 1.361429,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.56499940463437,
+      "queue_wait_seconds": [
+        0.14909,
+        0.110281,
+        0.175799,
+        0.715904
+      ],
+      "worker_seconds_per_job": 0.6447499990463257,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.023000001907348633,
+        0.03099989891052246,
+        0.023000001907348633,
+        0.03299999237060547,
+        0.023000001907348633,
+        0.03099989891052246,
+        0.023000001907348633,
+        0.032000064849853516
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "993c175b-611f-4c37-a6d4-eff7e2ae8cf8",
+          "latency": 0.793424,
+          "queue_wait": 0.14909
+        },
+        {
+          "job_id": "59226a85-932f-4ae1-a6d1-d471d21b6885",
+          "latency": 0.754497,
+          "queue_wait": 0.110281
+        },
+        {
+          "job_id": "28227b02-b0aa-42dc-9bed-2e564cf3c261",
+          "latency": 0.820752,
+          "queue_wait": 0.175799
+        },
+        {
+          "job_id": "674d0acc-959e-4d69-918c-fb7b68404b7a",
+          "latency": 1.361429,
+          "queue_wait": 0.715904
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-658fetcg",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 5,
+      "policy": "off",
+      "sample_count": 4,
+      "p50_seconds": 1.419504,
+      "p95_seconds": 5.34994,
+      "p99_seconds": 5.34994,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 0.7143110130132241,
+      "queue_wait_seconds": [
+        0.771709,
+        0.176709,
+        0.176906,
+        0.211381
+      ],
+      "worker_seconds_per_job": 1.7804999947547913,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.023999929428100586,
+        0.031000137329101562,
+        0.02200007438659668,
+        0.034999847412109375,
+        0.026000022888183594,
+        0.03500008583068848,
+        0.021999835968017578,
+        0.03099989891052246
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "6fe03bd6-207b-4c57-9468-c4cd00191677",
+          "latency": 1.419504,
+          "queue_wait": 0.771709
+        },
+        {
+          "job_id": "97a96a3f-fc69-4aed-8d83-460836bb19bb",
+          "latency": 5.34994,
+          "queue_wait": 0.176709
+        },
+        {
+          "job_id": "aae103a5-b9fd-49cf-beda-4423c7caed6e",
+          "latency": 0.827912,
+          "queue_wait": 0.176906
+        },
+        {
+          "job_id": "661b72f2-491d-4687-8e38-e68cda2049b4",
+          "latency": 0.861196,
+          "queue_wait": 0.211381
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-ktu5y5uv",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 5,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 0.825319,
+      "p95_seconds": 1.370535,
+      "p99_seconds": 1.370535,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.526012976356527,
+      "queue_wait_seconds": [
+        0.174509,
+        0.718534,
+        0.118115,
+        0.149732
+      ],
+      "worker_seconds_per_job": 0.655250072479248,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.023999929428100586,
+        0.03299999237060547,
+        0.02200007438659668,
+        0.03299999237060547,
+        0.023999929428100586,
+        0.03699994087219238,
+        0.025999784469604492,
+        0.03400015830993652
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "ffd9725f-0350-4030-8f5b-09f993350b6f",
+          "latency": 0.825319,
+          "queue_wait": 0.174509
+        },
+        {
+          "job_id": "4c7c5040-ff53-4237-96f6-7c83f6b8c314",
+          "latency": 1.370535,
+          "queue_wait": 0.718534
+        },
+        {
+          "job_id": "57bccbd0-61d4-4bca-822f-c53dd3384854",
+          "latency": 0.771814,
+          "queue_wait": 0.118115
+        },
+        {
+          "job_id": "dcfca9c1-c860-4067-82dc-f876c74bc930",
+          "latency": 0.8157,
+          "queue_wait": 0.149732
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-4jwjhocz",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 5,
+      "policy": "fixed",
+      "sample_count": 4,
+      "p50_seconds": 1.356946,
+      "p95_seconds": 1.394208,
+      "p99_seconds": 1.394208,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.4316155364523655,
+      "queue_wait_seconds": [
+        0.160111,
+        0.122255,
+        0.710972,
+        0.163033
+      ],
+      "worker_seconds_per_job": 0.9600000381469727,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 19189,
+      "checkpoint_publish_seconds": [
+        0.02200007438659668,
+        0.032000064849853516,
+        0.026999950408935547,
+        0.031000137329101562,
+        0.02499985694885254,
+        0.031000137329101562,
+        0.023000001907348633,
+        0.031000137329101562,
+        0.023000001907348633
+      ],
+      "loser_cancellation_seconds": [
+        0.020567893981933594
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "0cb74823-f3d6-4f76-bd95-89864e33a46a",
+          "latency": 1.394208,
+          "queue_wait": 0.160111
+        },
+        {
+          "job_id": "07129963-4207-4492-8038-9938e372e28b",
+          "latency": 0.770056,
+          "queue_wait": 0.122255
+        },
+        {
+          "job_id": "3fba9676-6619-489d-aaf8-c98543e527e8",
+          "latency": 1.356946,
+          "queue_wait": 0.710972
+        },
+        {
+          "job_id": "2d30b5b7-e3c6-45c9-9169-a2ba5800d296",
+          "latency": 0.812849,
+          "queue_wait": 0.163033
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-codskd5i",
+      "repeat": 1
+    },
+    {
+      "workload": "clean_saturated",
+      "checkpoint_interval": 5,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 0.822798,
+      "p95_seconds": 1.35635,
+      "p99_seconds": 1.35635,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.547647691442703,
+      "queue_wait_seconds": [
+        0.174465,
+        0.710829,
+        0.111549,
+        0.146527
+      ],
+      "worker_seconds_per_job": 0.6505001187324524,
+      "segments_recomputed": 0,
+      "checkpoint_bytes": 17668,
+      "checkpoint_publish_seconds": [
+        0.023999929428100586,
+        0.031999826431274414,
+        0.023000001907348633,
+        0.03299999237060547,
+        0.023999929428100586,
+        0.031999826431274414,
+        0.023000001907348633,
+        0.03500008583068848
+      ],
+      "loser_cancellation_seconds": [],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 4,
+        "segments_computed": 48,
+        "speculative_attempts": 0,
+        "speculative_wins": 0
+      },
+      "raw_samples": [
+        {
+          "job_id": "1b380e55-acfe-4915-8302-358fdd0a6f4d",
+          "latency": 0.822798,
+          "queue_wait": 0.174465
+        },
+        {
+          "job_id": "2f0f2c40-ba81-409e-b7c4-cd0b16a1fe34",
+          "latency": 1.35635,
+          "queue_wait": 0.710829
+        },
+        {
+          "job_id": "639e4160-2941-4fe2-b12d-73f740d71ed1",
+          "latency": 0.763978,
+          "queue_wait": 0.111549
+        },
+        {
+          "job_id": "02c39b6a-e6ae-4192-95a6-51c202c66a25",
+          "latency": 0.799856,
+          "queue_wait": 0.146527
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-kydl79es",
+      "repeat": 1
+    },
+    {
+      "workload": "slow",
+      "checkpoint_interval": 5,
+      "policy": "adaptive",
+      "sample_count": 4,
+      "p50_seconds": 1.352492,
+      "p95_seconds": 1.390277,
+      "p99_seconds": 1.390277,
+      "p99_is_exploratory": true,
+      "throughput_per_second": 2.4300911499488422,
+      "queue_wait_seconds": [
+        0.173368,
+        0.712139,
+        0.111313,
+        0.148704
+      ],
+      "worker_seconds_per_job": 0.9557499289512634,
+      "segments_recomputed": 5,
+      "checkpoint_bytes": 19189,
+      "checkpoint_publish_seconds": [
+        0.02200007438659668,
+        0.03299999237060547,
+        0.023000001907348633,
+        0.032000064849853516,
+        0.023999929428100586,
+        0.03600001335144043,
+        0.02200007438659668,
+        0.032000064849853516,
+        0.021999835968017578
+      ],
+      "loser_cancellation_seconds": [
+        0.026526927947998047
+      ],
+      "expiry_to_reclaim_seconds": [],
+      "costs": {
+        "attempts": 5,
+        "segments_computed": 53,
+        "speculative_attempts": 1,
+        "speculative_wins": 1
+      },
+      "raw_samples": [
+        {
+          "job_id": "758395f1-e43c-4f88-99b0-f15f77a92de1",
+          "latency": 1.390277,
+          "queue_wait": 0.173368
+        },
+        {
+          "job_id": "fd97110b-dd35-4140-859a-b9864750bb89",
+          "latency": 1.352492,
+          "queue_wait": 0.712139
+        },
+        {
+          "job_id": "c5c5a088-98ae-4653-ae87-71c5e76110db",
+          "latency": 0.76193,
+          "queue_wait": 0.111313
+        },
+        {
+          "job_id": "d28f11d9-9023-4c4f-b8d5-ea4b213909c0",
+          "latency": 0.799249,
+          "queue_wait": 0.148704
+        }
+      ],
+      "logs": "/tmp/ddtq-scenario-oprd9pmg",
+      "repeat": 1
+    }
+  ]
+}

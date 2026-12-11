@@ -1,0 +1,72 @@
+syntax = "proto3";
+package ddtq.v1;
+
+service Queue {
+  rpc Enqueue(EnqueueRequest) returns (Job);
+  rpc Claim(ClaimRequest) returns (ClaimResponse);
+  rpc Heartbeat(HeartbeatRequest) returns (HeartbeatResponse);
+  rpc Complete(CompleteRequest) returns (OperationResponse);
+  rpc Fail(FailRequest) returns (OperationResponse);
+  rpc GetJob(GetJobRequest) returns (Job);
+  rpc PublishCheckpoint(CheckpointRequest) returns (OperationResponse);
+}
+message ObjectRef { string key = 1; string version = 2; string sha256 = 3; uint64 size = 4; }
+message JobSpec {
+  uint32 schema_version = 1;
+  string handler = 2; // synthetic or ffmpeg
+  uint32 segments = 3;
+  uint32 segment_ms = 4;
+  uint32 checkpoint_interval = 5; // zero disables checkpoints
+  string content = 6;
+  ObjectRef input = 7;
+  uint32 video_segment_seconds = 8;
+  string codec = 9; // pinned libx264, ultrafast, yuv420p, single thread
+}
+message Manifest {
+  uint32 schema_version = 1;
+  string job_id = 2;
+  string attempt_id = 3;
+  string configuration_sha256 = 4;
+  uint32 total_segments = 5;
+  repeated ObjectRef segments = 6; // ordered, complete contiguous prefix
+}
+message CheckpointRequest { string attempt_id = 1; string request_id = 2; ObjectRef manifest = 3; }
+message EnqueueRequest {
+  string queue = 1;
+  string idempotency_key = 2;
+  string payload = 3;
+}
+message GetJobRequest { string job_id = 1; }
+message Job {
+  string job_id = 1;
+  string state = 2;
+  int32 round = 3;
+  string payload = 4;
+  string result = 5;
+  string winning_attempt_id = 6;
+  string last_error = 7;
+  string checkpoint = 8;
+  int32 checkpoint_prefix = 9;
+}
+message ClaimRequest {
+  string queue = 1;
+  string worker_id = 2;
+  int32 capacity = 3;
+  string host_id = 4;
+}
+message Attempt {
+  string attempt_id = 1;
+  string job_id = 2;
+  int32 round = 3;
+  string payload = 4;
+  int64 lease_deadline_unix_ms = 5;
+  string checkpoint = 6;
+  int32 starting_prefix = 7;
+  string kind = 8;
+}
+message ClaimResponse { repeated Attempt attempts = 1; }
+message HeartbeatRequest { string attempt_id = 1; int64 progress = 2; }
+message HeartbeatResponse { int64 lease_deadline_unix_ms = 1; }
+message CompleteRequest { string attempt_id = 1; string result = 2; }
+message FailRequest { string attempt_id = 1; string error = 2; bool permanent = 3; }
+message OperationResponse { bool applied = 1; }

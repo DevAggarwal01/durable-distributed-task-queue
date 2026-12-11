@@ -1,0 +1,3 @@
+Checks: '-*,clang-analyzer-*,bugprone-use-after-move,bugprone-infinite-loop,bugprone-integer-division,performance-move-const-arg,concurrency-*'
+WarningsAsErrors: '*'
+HeaderFilterRegex: '.*/(include/ddtq|src)/.*'

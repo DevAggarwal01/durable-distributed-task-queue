@@ -1,0 +1,7 @@
+/build/
+/out/
+/.vcpkg/
+.env
+*.log
+__pycache__/
+*.pyc

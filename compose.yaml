@@ -1,0 +1,97 @@
+name: durable-task-queue
+x-app: &app
+  build: .
+  image: ddtq:local
+  environment:
+    DATABASE_URL: postgresql://queue:local-demo-only@postgres:5432/queue
+    S3_ENDPOINT: http://minio:9000
+    S3_BUCKET: queue
+    S3_ACCESS_KEY: ddtq-local
+    S3_SECRET_KEY: ddtq-local-secret
+  depends_on:
+    migrate:
+      condition: service_completed_successfully
+    storage-init:
+      condition: service_completed_successfully
+services:
+  postgres:
+    image: postgres:16-bookworm@sha256:cd0e9518bda5f2ea667ff84d22795d089720c883f288e215d97ce57437e8ef37
+    environment:
+      POSTGRES_USER: queue
+      POSTGRES_PASSWORD: local-demo-only
+      POSTGRES_DB: queue
+    command: [postgres, -c, fsync=on, -c, synchronous_commit=on, -c, full_page_writes=on]
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U queue -d queue"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  migrate:
+    build: .
+    image: ddtq:local
+    environment:
+      DATABASE_URL: postgresql://queue:local-demo-only@postgres:5432/queue
+    command: [/app/bin/queue_migrate]
+    depends_on:
+      postgres:
+        condition: service_healthy
+  server-a:
+    <<: *app
+    command: [/app/bin/queue_server, --listen, "0.0.0.0:50051", --metrics, "0.0.0.0:9090", --policy, fixed]
+    ports: ["127.0.0.1:50051:50051", "127.0.0.1:9091:9090"]
+  server-b:
+    <<: *app
+    command: [/app/bin/queue_server, --listen, "0.0.0.0:50051", --metrics, "0.0.0.0:9090", --policy, fixed]
+    ports: ["127.0.0.1:50052:50051"]
+  worker-a:
+    <<: *app
+    command: [/app/bin/queue_worker, --server, "server-a:50051", --worker-id, worker-a]
+    depends_on: [server-a]
+  worker-b:
+    <<: *app
+    command: [/app/bin/queue_worker, --server, "server-b:50051", --worker-id, worker-b]
+    depends_on: [server-b]
+  worker-c:
+    <<: *app
+    command: [/app/bin/queue_worker, --server, "server-a:50051", --worker-id, worker-c]
+    depends_on: [server-a]
+  cli:
+    <<: *app
+    profiles: [tools]
+    entrypoint: [/app/bin/queue_cli]
+  minio:
+    build:
+      context: .
+      dockerfile: Dockerfile.minio
+    environment:
+      MINIO_ROOT_USER: ddtq-local
+      MINIO_ROOT_PASSWORD: ddtq-local-secret
+    volumes: [objects:/data]
+    ports: ["127.0.0.1:9000:9000", "127.0.0.1:9001:9001"]
+  storage-init:
+    <<: *app
+    command: [/app/bin/queue_artifacts, --action, init]
+    depends_on: [minio]
+    restart: on-failure
+  artifacts:
+    <<: *app
+    profiles: [tools]
+    entrypoint: [/app/bin/queue_artifacts]
+  prometheus:
+    image: prom/prometheus:v3.2.1
+    profiles: [observability]
+    volumes: ["./config/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["127.0.0.1:9090:9090"]
+  grafana:
+    image: grafana/grafana:11.6.0
+    profiles: [observability]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: local-demo-only
+    volumes:
+      - ./dashboards:/var/lib/grafana/dashboards:ro
+      - ./config/grafana:/etc/grafana/provisioning:ro
+    ports: ["127.0.0.1:3000:3000"]
+volumes:
+  postgres_data:
+  objects:
